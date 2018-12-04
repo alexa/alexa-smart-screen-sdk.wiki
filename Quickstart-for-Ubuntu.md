@@ -17,16 +17,23 @@ The Smart Screen and TV Device SDK is a collection of libraries and components t
 
 The [APL](https://developer.amazon.com/docs/alexa-presentation-language/apl-overview.html) allows you to build skills with voice and visual experiences that apply conditional layouts and data binding. For more information, see 
 
-**Download**
+## Install Dependencies 
 
-**Build**
+### Install the Alexa Presentation Library (APL) HTML Renderer 
+Download and compile...
 
-### Install additional dependencies
+### Install the Alexa Voice Service (AVS) C++ Device SDK
+Download and compile...
 
-The sampleApp uses the asio and websocketpp libraries to support websockets, install with the following commands:
+### Install External Dependencies
+
+ Install the Asio, websocketpp, and OpenSSL libraries. 
+
+<details open><summary>Example</summary>
+<p>
 
 ```
-# Install ASIO
+# Install Asio
 sudo apt-get install libasio-dev --no-install-recommends
  
 # In your /workspace directory download and extract websocketpp
@@ -36,20 +43,14 @@ tar -xvzf websocketpp-0.8.1.tar.gz
 # Install OpenSSL
 brew install openssl
 ```
+</p>
+</details>
 
-## Download the Smart Screen and TV Device SDK
+## Download the SDK
 
-```
-TODO: UPDATE WITH CORRECT CODE
-mkdir -p /workspace/alexaClientSDK
-cd /workspace/alexaClientSDK
-repo init -u ssh://git-codecommit.us-west-2.amazonaws.com/v1/repos/AlexaClientSDK-Manifest
-repo sync
-cd AlexaClientSDK
- 
-git checkout mmsdk-1.10
-```
+## Setup Security Certificates
 
+## Build
 ## Configure security security certificates
 
 <<TODO why do they need to configure security? What does this allow them to do? If they don't set up, what will happen? >>
