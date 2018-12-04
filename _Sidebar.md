@@ -1,4 +1,4 @@
-## Alexa Smart Screen and TV Device SDK
+**Alexa Smart Screen and TV Device SDK**
 * [Documentation](https://github.com/alexa/alexa-smart-screen-sdk-for-linux/wiki/Documentation)
 * [Alexa Smart Screen and TV Device SDK Overview]()
 * [Product Overview]() TODO link to marketing page -- can marketing page link to docs on Github?
