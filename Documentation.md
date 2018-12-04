@@ -19,7 +19,11 @@ The SDK libraries also depends on Asio, websocketpp, OpenSSL, and the dependenci
 | websocketpp | A stand-alone websocket client/server library that implements the websocket protocol [https://github.com/zaphoyd/websocketpp](https://github.com/zaphoyd/websocketpp) | TBD |
 | OpenSSL | An open source secure socket layer implementation used by many services [https://www.openssl.org/source/](https://www.openssl.org/source/) | TBD |
 
-## Install Dependencies
+## Download and Compile the Alexa Presentation Library (APL) HTML Renderer 
+
+## Download and Compile the Alexa Voice Service (AVS) C++ Device SDK
+
+## Install External Dependencies
 
 ### Ubuntu
 
@@ -61,8 +65,8 @@ brew install openssl
 
 ### Raspberry Pi
 
-## Download 
+## Download the SDK
 
-## Setup Security
+## Setup Security Certificates
 
 ## Build
