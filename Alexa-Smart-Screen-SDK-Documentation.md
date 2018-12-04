@@ -1,4 +1,0 @@
-Brief summary
-General requirements
-Installation guides
-Quickstarts
