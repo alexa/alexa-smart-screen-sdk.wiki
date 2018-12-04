@@ -1,11 +1,11 @@
 This page shows how to install the Alexa Smart Screen and TV Device SDK, initialize it, and interact with Alexa.
 
-## Before you begin
+## Prerequisites
 
 * Make sure that you are using Ubuntu 16.04 or greater
 * Make sure that your system [meets these general requirements]()
 
-### Download and build the Alexa Voice Service Device SDK
+### 1. Download and build the Alexa Voice Service Device SDK
 
 The Smart Screen and TV Device SDK is a collection of libraries and components to use with the [Alexa Voice Service (AVS) Device SDK]((https://github.com/alexa/avs-device-sdk/wiki)). You 
 
@@ -13,7 +13,7 @@ The Smart Screen and TV Device SDK is a collection of libraries and components t
 
 **Build**
 
-### Download and build the Alexa Presentation Language (APL) HTML renderer 
+### 2. Download and build the Alexa Presentation Language (APL) HTML renderer 
 
 The [APL](https://developer.amazon.com/docs/alexa-presentation-language/apl-overview.html) allows you to build skills with voice and visual experiences that apply conditional layouts and data binding. For more information, see 
 
@@ -21,7 +21,11 @@ The [APL](https://developer.amazon.com/docs/alexa-presentation-language/apl-over
 
 **Build**
 
-### Install additional dependencies
+### 3. Install additional dependencies
+
+The sampleApp uses the asio and websocketpp libraries to support websockets, install with the following commands:
+
+
 
 ```
 # Install ASIO
@@ -35,9 +39,18 @@ tar -xvzf websocketpp-0.8.1.tar.gz
 brew install openssl
 ```
 
-### Download the Smart Screen and TV Device SDK
+## Download the Smart Screen and TV Device SDK
 
-xdg-open ./dist/index.html
+```
+TODO: UPDATE WITH CORRECT CODE
+mkdir -p /workspace/alexaClientSDK
+cd /workspace/alexaClientSDK
+repo init -u ssh://git-codecommit.us-west-2.amazonaws.com/v1/repos/AlexaClientSDK-Manifest
+repo sync
+cd AlexaClientSDK
+ 
+git checkout mmsdk-1.10
+```
 
 ## Configure security security certificates
 
@@ -71,19 +84,55 @@ Under Authorities, import ca.cert
 1.2.3.2.3. Chrome Instructions (Ubuntu 16.04 with Chrome 69/Raspberry pi3 with Chromium)
 This should be almost identical ti Firefox ones. Accessing https://localhost:8933/ can show HTTP Error 426, but you can ignore this error.
 
-## Build
+## Build the Alexa sample app
 
-### Build the Alexa sample app
+Note: You may need to adjust portaudio and websocketpp paths if they were not installed in /workspace
 
-### Build the front end display
+1. Build app
 
+```
+cd /workspace/alexaClientSDK
+mkdir build
+cd build
+cmake -DENABLE_WEBSOCKET_SERVER=ON -DWEBSOCKETPP_INCLUDE_DIR=</path/to>/websocketpp-0.8.1 -DOPENSSL_ROOT_DIR=/usr/local/opt/openssl -DGSTREAMER_MEDIA_PLAYER=ON -DCMAKE_BUILD_TYPE=DEBUG -DPORTAUDIO=ON -DPORTAUDIO_LIB_PATH=</path/to>/portaudio/lib/.libs/libportaudio.a -DPORTAUDIO_INCLUDE_DIR=</path/to>/portaudio/include/ ../AlexaClientSDK
+make
+```
+
+2. Buid front end (TODO what does this actually mean?, Is there a better way to phrase this?
+
+```
+cd /workspace/alexaClientSDK/AlexaClientSDK/GUI/js
+# In the package.json file replace ApmlRenderer to point to the umd directory that was created in the ApmlRenderer package in the previous build step.
+# If you running into issues with nm because of residual files left behind do rm -rf package-lock.json node_modules and start a fresh build.
+npm install
+npm run build
+```
 ## Run
 
-### Run the app
+1. Run app
+```
+AlexaClientSDKConfig.json is generated from following the github page linked above, note: your device may not be whitelisted to receive APML, however you should still be able to use the frontend with the existing AVS templates.
+```
 
-### Setup your browser
+2. Setup browser to use imported certificate
+Launch SasmpleApp.
+Open https://localhost:8933/ in browser, choose MMSDK_Client_Cert when asked, enter password and press "Always Allow"
+Open AlexaClientSDK/GUI/js/dist/index.html as usual.
+Enjoy secure channel in between GUI and AVS SDK.
 
-### Run the frontend
+3. Run the frontend
+
+```
+# add insecure=1 (after loading in the browser) if running without SSL
+cd /workspace/alexaClientSDK/AlexaClientSDK/GUI/js
+open ./dist/index.html
+ 
+ 
+# For chrome - to run chrome in shell mode and extended memory debugging
+# same comment here add/remove insecure=1
+/Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome --app="file:///workspace/alexaClientSDK/AlexaClientSDK/GUI/js/dist/index.html?insecure=1" --app-shell-host-window-size=500x400 --enable-precise-memory-info
+
+```
 
 ## Interact with Alexa
 
