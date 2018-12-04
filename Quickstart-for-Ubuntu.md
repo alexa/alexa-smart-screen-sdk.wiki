@@ -15,7 +15,7 @@ The Smart Screen and TV Device SDK is a collection of libraries and components t
 
 ### Download and build the Alexa Presentation Language (APL) HTML renderer 
 
-The APL allows you to build skills with voice and visual experiences that apply conditional layouts and data binding. For more information, see 
+The [APL](https://developer.amazon.com/docs/alexa-presentation-language/apl-overview.html) allows you to build skills with voice and visual experiences that apply conditional layouts and data binding. For more information, see 
 
 **Download**
 
@@ -89,6 +89,7 @@ This should be almost identical ti Firefox ones. Accessing https://localhost:893
 
 This will open your default web browser, 
 
+```
 # add insecure=1 (after loading in the browser) if running without SSL
 cd /workspace/alexaClientSDK/AlexaClientSDK/GUI/js
 open ./dist/index.html
@@ -97,6 +98,8 @@ open ./dist/index.html
 # For chrome - to run chrome in shell mode and extended memory debugging
 # same comment here add/remove insecure=1
 /Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome --app="file:///workspace/alexaClientSDK/AlexaClientSDK/GUI/js/dist/index.html?insecure=1" --app-shell-host-window-size=500x400 --enable-precise-memory-info
+```
+
 This will display device chrome with a tap-to-talk button, click the tap to talk button and try the following utterances:
 
 | Utterance | Template |
