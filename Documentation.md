@@ -1,4 +1,4 @@
-## Alexa Smart Screen SDK Documentation
+## Alexa Smart Screen and TV SDK Documentation
 
 Synopsis
 
