@@ -3,9 +3,9 @@
 * [Documentation](https://github.com/alexa/alexa-smart-screen-sdk-for-linux/wiki/Documentation)
 
 **Quickstarts**
-* [For Linux]()
 * [For MacOS](https://github.com/alexa/alexa-smart-screen-sdk-for-linux/wiki/Quickstart-for-macOS)
-* [For Raspberry Pi]
+* [For Raspberry Pi]()
+* [For Ubuntu](https://github.com/alexa/alexa-smart-screen-sdk-for-linux/wiki/Quickstart-for-Ubuntu)
 
 **How-to Guides**
 * Installing the SDK
