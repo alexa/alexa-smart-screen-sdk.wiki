@@ -4,6 +4,8 @@ Synopsis
 
 ## Requirements
 
+
+
 **Software**
 - Installed AVS Device SDK (link)
 
@@ -42,7 +44,7 @@ brew install openssl
 
 ### Raspberry Pi
 
-## Download
+## Download 
 
 ## Setup Security
 
