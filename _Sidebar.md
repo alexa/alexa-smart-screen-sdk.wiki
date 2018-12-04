@@ -9,7 +9,11 @@
 
 **How-to Guides**
 * Installing the SDK
- * Prerequisites
- * Using the installer
+  * Prerequisites
+  * Dependencies
+  * Download the SDK
+* Setting up the SDK
+  * Initializing the SDK
+  * Managing certificates
 
 **APIs and Reference**
