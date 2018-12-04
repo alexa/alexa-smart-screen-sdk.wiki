@@ -5,7 +5,10 @@ Synopsis
 ## Requirements
 
 **Software**
-- Installed AVS Device SDK (link)
+
+- This SDK is dependent on the Alexa Voice Service (AVS) C++ Device SDK. You must [download and install the SDK](https://github.com/alexa/avs-device-sdk/wiki) on your system and initialize it before you can use the Alexa Smart Screen and TV Device SDK.
+
+- APL HTML5 Renderer
 
 **Hardware**
 
