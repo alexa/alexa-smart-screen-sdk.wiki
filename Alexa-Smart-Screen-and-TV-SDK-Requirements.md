@@ -1,5 +1,3 @@
-# Alexa Smart Screen and TV SDK Requirements
-
 Synopsis
 
 ## Requirements
