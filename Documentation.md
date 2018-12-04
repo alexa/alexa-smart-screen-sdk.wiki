@@ -25,25 +25,6 @@ The SDK libraries also depends on Asio, websocketpp, OpenSSL, and the dependenci
 
 ## Install External Dependencies
 
-### Ubuntu
-
-<details open><summary>Example</summary>
-<p>
-
-```
-# Install Asio
-sudo apt-get install libasio-dev --no-install-recommends
- 
-# In your /workspace directory download and extract websocketpp
-wget https://github.com/zaphoyd/websocketpp/archive/0.8.1.tar.gz -O websocketpp-0.8.1.tar.gz
-tar -xvzf websocketpp-0.8.1.tar.gz
- 
-# Install OpenSSL
-brew install openssl
-```
-</p>
-</details>
-
 ### MacOS
 
 <details open><summary>Example</summary>
@@ -64,6 +45,25 @@ brew install openssl
 </details>
 
 ### Raspberry Pi
+
+### Ubuntu
+
+<details open><summary>Example</summary>
+<p>
+
+```
+# Install Asio
+sudo apt-get install libasio-dev --no-install-recommends
+ 
+# In your /workspace directory download and extract websocketpp
+wget https://github.com/zaphoyd/websocketpp/archive/0.8.1.tar.gz -O websocketpp-0.8.1.tar.gz
+tar -xvzf websocketpp-0.8.1.tar.gz
+ 
+# Install OpenSSL
+brew install openssl
+```
+</p>
+</details>
 
 ## Download the SDK
 
