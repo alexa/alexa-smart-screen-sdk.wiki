@@ -39,7 +39,7 @@ brew install openssl
 
 xdg-open ./dist/index.html
 
-## Setup Security Certificates
+## Configure security security certificates
 
 <<TODO why do they need to configure security? What does this allow them to do? If they don't set up, what will happen? >>
 
@@ -70,3 +70,39 @@ Under Your Certificates import client.p12.
 Under Authorities, import ca.cert
 1.2.3.2.3. Chrome Instructions (Ubuntu 16.04 with Chrome 69/Raspberry pi3 with Chromium)
 This should be almost identical ti Firefox ones. Accessing https://localhost:8933/ can show HTTP Error 426, but you can ignore this error.
+
+## Build
+
+### Build the Alexa sample app
+
+### Build the front end display
+
+## Run
+
+### Run the app
+
+### Setup your browser
+
+### Run the frontend
+
+## Interact with Alexa
+
+This will open your default web browser, 
+
+# add insecure=1 (after loading in the browser) if running without SSL
+cd /workspace/alexaClientSDK/AlexaClientSDK/GUI/js
+open ./dist/index.html
+ 
+
+# For chrome - to run chrome in shell mode and extended memory debugging
+# same comment here add/remove insecure=1
+/Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome --app="file:///workspace/alexaClientSDK/AlexaClientSDK/GUI/js/dist/index.html?insecure=1" --app-shell-host-window-size=500x400 --enable-precise-memory-info
+This will display device chrome with a tap-to-talk button, click the tap to talk button and try the following utterances:
+
+| Utterance | Template |
+|-----------|----------|
+| What is the weather? | WeatherTemplate |
+| Who is Courtney Barnett? | BodyTemplate2 |
+| Add 'buy cereal' to my todo list / Show me my todo list | ListTemplate1 |
+| Play David Bowie on iHeart Radio | Render Player Info |
+| What does petrichor mean? | BodyTemplate1 |
