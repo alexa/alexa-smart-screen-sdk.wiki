@@ -19,8 +19,8 @@
   * Managing certificates
 
 **APIs and Reference**
-* Alexa Voice Service
-* APL
+* [Alexa Voice Service](https://developer.amazon.com/alexa-voice-service)
+* [Alexa Presentation Library](https://developer.amazon.com/docs/alexa-presentation-language/apl-overview.html)
 
 **Resources**
 * [Release Notes](https://github.com/alexa/alexa-smart-screen-sdk-for-linux/wiki/Release-Notes)
