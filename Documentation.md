@@ -14,7 +14,7 @@ Synopsis
 
 **Libraries**
 
-The SDK also depends on Asio, websocketpp, OpenSSL, and the dependencies of those libraries. The Alexa Smart Screen and TV Device C++ Client libraries are tested with the following versions of these dependencies:
+The SDK also depends on Asio, websocketpp, OpenSSL and the dependencies of those libraries. The Alexa Smart Screen and TV Device C++ Client libraries are tested with the following versions of these dependencies:
 
 | Name | Description | Minimum Version |
 |--|--|--|
@@ -31,6 +31,8 @@ Download and compile...
 Download and compile...
 
 ### Install External Dependencies
+
+ Install the Asio, websocketpp, and OpenSSL libraries. 
 
 #### MacOS
 
