@@ -15,3 +15,6 @@ The Alexa Smart Screen and TV Device SDK is a set of libraries that brings visua
 
 ## More information
 
+| [Quickstarts]() | [How-to Guides]() | [APIs and Reference]() |  [Concepts]() |  [Resources]() |  [Support]() |
+|-----------------|---------------|--------------------|-----------|----------|--|
+
