@@ -1,7 +1,7 @@
 ## Alexa Smart Screen and TV Device SDK
-* [Product Overview]() TODO link to marketing page -- can marketing page link to docs on Github?
 * [Alexa Smart Screen and TV Device SDK Overview]()
 * [Documentation](https://github.com/alexa/alexa-smart-screen-sdk-for-linux/wiki/Documentation)
+* [Product Overview]() TODO link to marketing page -- can marketing page link to docs on Github?
 
 **Quickstarts**
 * [For MacOS](https://github.com/alexa/alexa-smart-screen-sdk-for-linux/wiki/Quickstart-for-macOS)
