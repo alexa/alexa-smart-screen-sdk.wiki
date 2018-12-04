@@ -17,3 +17,5 @@
   * Managing certificates
 
 **APIs and Reference**
+
+**Resources**
