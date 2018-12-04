@@ -23,3 +23,4 @@
 * APL
 
 **Resources**
+* [Release Notes](https://github.com/alexa/alexa-smart-screen-sdk-for-linux/wiki/Release-Notes)
