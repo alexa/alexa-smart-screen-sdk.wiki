@@ -1,11 +1,11 @@
 This page shows how to install the Alexa Smart Screen and TV Device SDK, initialize it, and interact with Alexa.
 
-## Prerequisites
+## Before you begin
 
 * Make sure that you are using Ubuntu 16.04 or greater
 * Make sure that your system [meets these general requirements]()
 
-### 1. Download and build the Alexa Voice Service Device SDK
+### Download and build the Alexa Voice Service Device SDK
 
 The Smart Screen and TV Device SDK is a collection of libraries and components to use with the [Alexa Voice Service (AVS) Device SDK]((https://github.com/alexa/avs-device-sdk/wiki)). You 
 
@@ -13,7 +13,7 @@ The Smart Screen and TV Device SDK is a collection of libraries and components t
 
 **Build**
 
-### 2. Download and build the Alexa Presentation Language (APL) HTML renderer 
+### Download and build the Alexa Presentation Language (APL) HTML renderer 
 
 The [APL](https://developer.amazon.com/docs/alexa-presentation-language/apl-overview.html) allows you to build skills with voice and visual experiences that apply conditional layouts and data binding. For more information, see 
 
@@ -21,11 +21,9 @@ The [APL](https://developer.amazon.com/docs/alexa-presentation-language/apl-over
 
 **Build**
 
-### 3. Install additional dependencies
+### Install additional dependencies
 
 The sampleApp uses the asio and websocketpp libraries to support websockets, install with the following commands:
-
-
 
 ```
 # Install ASIO
