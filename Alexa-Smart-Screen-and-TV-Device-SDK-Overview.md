@@ -6,3 +6,10 @@ AVS C++ Device SDK
 
 
 ## Architecture
+
+## AVS and the Smart Screen and TV Device SDK
+
+The Alexa Smart Screen and TV Device SDK is a set of libraries that brings visual experience capabilities to your Alexa built-in products. You must download and install the AVS C++ Device SDK, the APL HTML renderer, and additional dependencies before you can use the Alexa Smart Screen and TV Device SDK.
+
+## More information
+
