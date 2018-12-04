@@ -4,8 +4,6 @@ Synopsis
 
 ## Requirements
 
-
-
 **Software**
 - Installed AVS Device SDK (link)
 
