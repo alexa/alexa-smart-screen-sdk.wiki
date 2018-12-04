@@ -13,7 +13,7 @@ Synopsis
 
 ## Install Dependencies
 
-### Linux
+### Ubuntu
 
 ```
 # Install ASIO
