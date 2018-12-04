@@ -10,10 +10,7 @@
 * [For Ubuntu](https://github.com/alexa/alexa-smart-screen-sdk-for-linux/wiki/Quickstart-for-Ubuntu)
 
 **How-to Guides**
-* Installing the SDK
-  * Prerequisites
-  * Dependencies
-  * Download the SDK
+* [Installing the SDK](https://github.com/alexa/alexa-smart-screen-sdk-for-linux/wiki/Installing-the-SDK)
 * Setting up the SDK
   * Initializing the SDK
   * Managing certificates
