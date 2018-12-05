@@ -11,9 +11,9 @@
 
 **How-to Guides**
 * [Installing the SDK](https://github.com/alexa/alexa-smart-screen-sdk-for-linux/wiki/Installing-the-SDK)
-* Setting up the SDK
-  * Initializing the SDK
-  * Managing certificates
+* [Setting up the SDK]()
+  * [Managing certificates]()
+  * [Building the SDK]()
 
 **APIs and Reference**
 * [Alexa Voice Service](https://developer.amazon.com/alexa-voice-service)
