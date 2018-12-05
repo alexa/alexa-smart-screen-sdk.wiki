@@ -1,7 +1,7 @@
 ## Install Dependencies 
 
 ### Install the Alexa Presentation Library (APL) HTML Renderer 
-Download and compile...
+Download and build...
 
 ### Install the Alexa Voice Service (AVS) C++ Device SDK
 Download and compile...
@@ -52,6 +52,15 @@ brew install openssl
 
 ## Download the SDK
 
+```
+mkdir -p /workspace/alexaClientSDK
+cd /workspace/alexaClientSDK
+repo init -u ssh://git-codecommit.us-west-2.amazonaws.com/v1/repos/AlexaClientSDK-Manifest
+repo sync
+cd AlexaClientSDK
+ 
+git checkout mmsdk-1.10
+```
 ## Setup Security Certificates
 
 ## Build
