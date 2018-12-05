@@ -18,7 +18,13 @@ The Alexa Smart Screen and TV Device SDK runs on Ubuntu Linux, macOS, and Raspbe
 | Ubuntu | Ubuntu Linux 16.04 LTS only |
 | Raspberry Pi | Raspberry Pi 3 (recommended), or 2 |
 
-## System Dependencies
+## Dependencies
+
+These are required dependencies, and must be installed and initialized:
+
+* The Alexa Presentation Library (APL) HTML renderer
+* The Alexa Voice Servicer (AVS) C++ Device SDK
+* Some External Libraries
 
 ### Install Alexa Presentation Library (APL) HTML Renderer
 
@@ -54,11 +60,11 @@ The Alexa Voice Service (AVS) C++ Device SDK provides an interface for the Alexa
 
 You must download and install the [AVS C++ Device SDK](https://github.com/alexa/avs-device-sdk/wiki), the APL HTML renderer, and additional dependencies before you can use the Alexa Smart Screen and TV Device SDK.) on your system and initialize it before you can use the Alexa Smart Screen and TV Device SDK.
 
-## Install External Libraries
+### Install External Libraries
 
  Install the Asio, websocketpp, and OpenSSL libraries. 
 
-### MacOS
+#### MacOS
 
 <details open><summary>Example</summary>
 <p>
@@ -77,9 +83,9 @@ brew install openssl
 </p>
 </details>
 
-### Raspberry Pi
+#### Raspberry Pi
 
-### Ubuntu
+#### Ubuntu
 
 <details open><summary>Example</summary>
 <p>
@@ -112,7 +118,8 @@ git checkout mmsdk-1.10
 
 ## What's Next? 
 
-* Read x to learn more about x
+* Read [Configuring Security Certificates]() to learn more about x.
+* Read [Build Instructions]() to learn more about how to build the SDK.
 
 
 
