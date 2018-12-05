@@ -18,9 +18,9 @@ The Alexa Smart Screen and TV Device SDK runs on Ubuntu Linux, macOS, and Raspbe
 | Ubuntu | Ubuntu Linux 16.04 LTS only |
 | Raspberry Pi | Raspberry Pi 3 (recommended), or 2 |
 
-## Install System Dependencies
+## System Dependencies
 
-### Alexa Presentation Library (APL) HTML Renderer
+### Install Alexa Presentation Library (APL) HTML Renderer
 
 **What is the Alexa Presentation Library (APL)?**
 
@@ -30,7 +30,7 @@ TODO: What is the APL HTML Renderer?
 
 **What is the APL HTML Renderer?**
 
-**Download**
+#### Download
 
 ```
 cd /workspace
@@ -39,7 +39,7 @@ cd mmsdk
 brazil ws use -p Mmsdk-apml-htmlrenderer
 ```
 
-**Build**
+#### Build
 
 ```
 cd src/Mmsdk-apml-htmlrenderer
@@ -48,7 +48,7 @@ brazil-build umd-build
 ``` 
 This will create a directory named **umd** under **src/Mmsdk-apml-htmlrenderer**. This will be used later while building the frontend.
 
-### Alexa Voice Service (AVS) C++ Device SDK
+### Install Alexa Voice Service (AVS) C++ Device SDK
 
 The Alexa Voice Service (AVS) C++ Device SDK provides an interface for the Alexa Voice Service (AVS) that allows developers to add intelligent voice control to connected products.
 
