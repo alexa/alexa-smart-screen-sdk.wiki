@@ -1,5 +1,5 @@
 # Alexa Smart Screen and TV Device SDK Overview 
-# !!DRAFT!!
+# This site, and all of it's subjects are in a DRAFT state. They are subject to change at any time.
 
 The Alexa Smart Screen and TV Device SDK is a C++-based set of libraries that brings visual experience support to the Alexa Voice Service (AVS) Device C++ SDK...
 
