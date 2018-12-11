@@ -5,6 +5,8 @@ The Alexa Smart Screen and TV Device SDK is a set of libraries that brings visua
 
 ## Prerequisites
 
+The SDK runs on Linux, macOS, and Ubuntu 16.04.
+
 **Hardware**
 
 **Libraries**
@@ -18,7 +20,6 @@ The SDK also depends on Asio, websocketpp, OpenSSL and the dependencies of those
 | OpenSSL | An open source secure socket layer implementation used by many services [https://www.openssl.org/source/](https://www.openssl.org/source/) | TBD |
 
 ## Capabilities
-
 
 
 ## More information
