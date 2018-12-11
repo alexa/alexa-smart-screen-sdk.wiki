@@ -1,27 +1,9 @@
 # Getting Started 
 # !!DRAFT!!
 
-The Alexa Smart Screen and TV Device SDK is a C++-based set of libraries that brings visual experience support to the Alexa Voice Service (AVS) Device C++ SDK...
+The Alexa Smart Screen and TV Device SDK is a set of libraries that brings visual experience capabilities to your Alexa built-in products. You must download and install the [AVS C++ Device SDK](https://github.com/alexa/avs-device-sdk/wiki), the [Alexa Presentation Library (APL) HTML renderer](link to the apl overview and installation guide), and a few other dependencies before you can use the SDK.
 
-## Components
-
-* Alexa Presentation Library (APL)
-* AVS C++ Device SDK
-
-
-## Architecture
-
-## AVS and the Smart Screen and TV Device SDK
-
-The Alexa Smart Screen and TV Device SDK is a set of libraries that brings visual experience capabilities to your Alexa built-in products. You must download and install the [AVS C++ Device SDK](https://github.com/alexa/avs-device-sdk/wiki), the APL HTML renderer, and additional dependencies before you can use the Alexa Smart Screen and TV Device SDK.
-
-## Requirements
-
-**Software**
-
-- This SDK is dependent on the Alexa Voice Service (AVS) C++ Device SDK. You must [download and install the SDK](https://github.com/alexa/avs-device-sdk/wiki) on your system and initialize it before you can use the Alexa Smart Screen and TV Device SDK.
-
-- APL HTML5 Renderer
+## Prerequisites
 
 **Hardware**
 
