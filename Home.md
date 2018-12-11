@@ -1,7 +1,7 @@
 # Getting Started 
 # !!DRAFT!!
 
-The Alexa Smart Screen and TV Device SDK is a set of libraries that brings visual experience capabilities to your Alexa built-in products. You must download and install the [AVS C++ Device SDK](https://github.com/alexa/avs-device-sdk/wiki), the [Alexa Presentation Library (APL) HTML renderer](link to the apl overview and installation guide), and a few other dependencies before you can use the SDK.
+The Alexa Smart Screen and TV Device SDK is a set of libraries that brings visual experience capabilities to your Alexa built-in products. You must download and install the [AVS C++ Device SDK](https://github.com/alexa/avs-device-sdk/wiki), the [Alexa Presentation Library (APL) HTML renderer](link to the APL overview and installation guide), and a few other dependencies before you can use the SDK.
 
 ## Prerequisites
 
@@ -16,6 +16,10 @@ The SDK also depends on Asio, websocketpp, OpenSSL and the dependencies of those
 | Asio C++ library | An asynchronous input/ouptut library that enables websocketpp [https://think-async.com/](https://think-async.com/) | TBD |
 | websocketpp | A stand-alone websocket client/server library that implements the websocket protocol [https://github.com/zaphoyd/websocketpp](https://github.com/zaphoyd/websocketpp) | TBD |
 | OpenSSL | An open source secure socket layer implementation used by many services [https://www.openssl.org/source/](https://www.openssl.org/source/) | TBD |
+
+## Capabilities
+
+
 
 ## More information
 
