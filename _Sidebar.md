@@ -1,5 +1,5 @@
 **Alexa Smart Screen and TV Device SDK**
-* [Alexa Smart Screen and TV Device SDK Overview](https://github.com/alexa/alexa-smart-screen-sdk-for-linux/wiki)
+* [Getting Started](https://github.com/alexa/alexa-smart-screen-sdk-for-linux/wiki)
 * [Product Overview](https://developer.amazon.com/alexa-voice-service/alexa-smart-screen-sdk)
 
 **Quickstarts**
