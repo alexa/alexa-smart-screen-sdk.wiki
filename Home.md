@@ -6,8 +6,6 @@ The Alexa Smart Screen and TV Device SDK extends the Alexa Device SDK via a set 
 
 The SDK runs on Linux, macOS, and Ubuntu 16.04.
 
-**Hardware**
-
 **Libraries**
 
 The SDK also depends on Asio, websocketpp, OpenSSL and the dependencies of those libraries. The Alexa Smart Screen and TV Device C++ Client libraries are tested with the following versions of these dependencies:
