@@ -1,5 +1,3 @@
 ## [macOS]()
 
 ## [Raspberry Pi]()
-
-## [Ubuntu]()
