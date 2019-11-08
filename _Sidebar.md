@@ -1,21 +1,15 @@
-**Alexa Smart Screen and TV Device SDK**
-* [Getting Started](https://github.com/alexa/alexa-smart-screen-sdk-for-linux/wiki)
+**Alexa Smart Screen SDK**
+* [Getting Started](https://github.com/alexa/alexa-smart-screen-sdk/wiki)
 * [Product Overview](https://developer.amazon.com/alexa-voice-service/alexa-smart-screen-sdk)
 
 **Quickstarts**
-* [All Quickstarts](https://github.com/alexa/alexa-smart-screen-sdk-for-linux/wiki/Quickstarts)
-* [For MacOS](https://github.com/alexa/alexa-smart-screen-sdk-for-linux/wiki/Quickstart-for-macOS)
+* [All Quickstarts](https://github.com/alexa/alexa-smart-screen-sdk/wiki/Quickstarts)
+* [For MacOS](https://github.com/alexa/alexa-smart-screen-sdk/wiki/Quickstart-for-macOS)
 * [For Raspberry Pi]()
-
-**How-to Guides**
-* [Installing the SDK](https://github.com/alexa/alexa-smart-screen-sdk-for-linux/wiki/Installing-the-SDK)
-* [Setting up the SDK]()
-  * [Managing certificates]()
-* [Building the SDK]()
 
 **APIs and Reference**
 * [Alexa Voice Service](https://developer.amazon.com/alexa-voice-service)
 * [Alexa Presentation Library](https://developer.amazon.com/docs/alexa-presentation-language/apl-overview.html)
 
 **Resources**
-* [Release Notes](https://github.com/alexa/alexa-smart-screen-sdk-for-linux/wiki/Release-Notes)
+* [Release Notes](https://github.com/alexa/alexa-smart-screen-sdk/wiki/Release-Notes)
