@@ -1,5 +1,3 @@
-# Alexa Smart Screen SDK Quick Start Guide for Raspberry Pi
-
 This guide provides step-by-step instructions for setting up the Alexa Smart Screen SDK on a Raspberry Pi 3 Model B running [Raspbian Stretch with Desktop](https://www.raspberrypi.org/downloads/raspbian/). The instructions on this page will guide you through obtaining the SDK, installing and building the SDK, and running the included sample app.
 
 **Note**: If you receive any error messages as you perform the steps below, check the [Troubleshooting Guide](https://github.com/alexa/alexa-smart-screen-sdk/wiki/Troubleshooting-Guide), which addresses several common build errors.
