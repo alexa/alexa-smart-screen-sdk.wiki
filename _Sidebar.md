@@ -5,7 +5,7 @@
 **Quickstarts**
 * [All Quickstarts](https://github.com/alexa/alexa-smart-screen-sdk/wiki/Quickstarts)
 * [For MacOS](https://github.com/alexa/alexa-smart-screen-sdk/wiki/Quickstart-for-macOS)
-* [For Raspberry Pi]()
+* [For Raspberry Pi](https://github.com/alexa/alexa-smart-screen-sdk/wiki/Raspberry-Pi-Quick-Start-Guide)
 
 **APIs and Reference**
 * [Alexa Voice Service](https://developer.amazon.com/alexa-voice-service)
