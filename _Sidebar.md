@@ -12,4 +12,4 @@
 * [Alexa Presentation Library](https://developer.amazon.com/docs/alexa-presentation-language/apl-overview.html)
 
 **Resources**
-* [Release Notes](https://github.com/alexa/alexa-smart-screen-sdk/wiki/Release-Notes)
+* [Troubleshooting Guide](https://github.com/alexa/alexa-smart-screen-sdk/wiki/)
