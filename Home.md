@@ -5,3 +5,5 @@ The Alexa Smart Screen and TV Device SDK extends the [Alexa Device SDK](https://
 ## Architecture
 
 ![](https://m.media-amazon.com/images/G/01/mobile-apps/dex/sssdk/Alexa-voice-service_Medici_high-level-component-smart-screen-sdk.png)
+
+![](https://m.media-amazon.com/images/G/01/mobile-apps/dex/sssdk/Alexa-voice-service_Medici_detailed-component-smart-screen-sdk.png)
