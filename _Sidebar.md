@@ -9,7 +9,7 @@
 
 **APIs and Reference**
 * [Alexa Voice Service](https://developer.amazon.com/alexa-voice-service)
-* [Alexa Presentation Library](https://developer.amazon.com/docs/alexa-presentation-language/apl-overview.html)
+* [Alexa Presentation Language](https://developer.amazon.com/docs/alexa-presentation-language/apl-overview.html)
 
 **Resources**
 * [Troubleshooting Guide](https://github.com/alexa/alexa-smart-screen-sdk/wiki/Troubleshooting-Guide)
