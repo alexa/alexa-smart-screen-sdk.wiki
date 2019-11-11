@@ -1,5 +1,3 @@
-# Alexa Smart Screen SDK Quick Start Guide for MacOS
-
 This page describes how to set up the Alexa Smart Screen SDK on a computer running MacOS. The instructions on this page will guide you through obtaining the SDK, installing and building the SDK, and running the included sample app.
 
 **Note**: If you previously installed the AVS SDK v1.15 and were able to successfully run the sample app on your Mac, you can skip the setup steps related to the AVS SDK and start by downloading the Smart Screen SDK, as described in Step 3. If you have a different version of the AVS SDK installed, follow the instructions on this page to install v1.15.
