@@ -36,7 +36,7 @@ The following task list outlines the process that you will need to follow to obt
 7. [Step 7: Build the Alexa Smart Screen SDK.](#buildsss)
 8. [Step 8: Run the Alexa Smart Screen SDK sample app.](#runsampleapp)
 
-## [Step 1: Create an AVS device on the Amazon Developer Portal]
+## Step 1: Create an AVS device on the Amazon Developer Portal
 
 One of the prerequisites for using both the AVS Device SDK sample app and the Alexa Smart Screen SDK sample app is to have a test device registered as a placeholder on the Amazon Developer Portal.
 
@@ -44,7 +44,7 @@ Follow the instructions to [Create a Security Profile](https://github.com/alexa/
 
 Make sure that you download and save the `config.json` file for later use.
 
-[Step 2: Set up your development environment on your Mac]
+## Step 2: Set up your development environment on your Mac
 
 To set up your development environment on your Mac:
 
