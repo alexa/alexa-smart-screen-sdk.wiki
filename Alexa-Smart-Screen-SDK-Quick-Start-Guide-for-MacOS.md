@@ -27,16 +27,16 @@ xcode-select --version
 
 The following task list outlines the process that you will need to follow to obtain, install, and build the Alexa Voice Service (AVS) Device SDK and the Alexa Smart Screen SDK to get the Smart Screen SDK sample app up and running on your Mac OS computer. If you have previously installed and ran the AVS SDK v1.15, you can skip the steps related to that.
 
-1. [Step 1: Create an AVS device on the developer portal, including a security profile.](#securityprofile)
-2. [Step 2: Set up your development environment on your Mac.](#environment)
+1. [Step 1: Create an AVS device on the developer portal, including a security profile.](#step-1-create-an-avs-device-on-the-amazon-developer-portal)
+2. [Step 2: Set up your development environment on your Mac.](#step-2-set-up-your-development-environment-on-your-mac)
 3. [Step 3: Download the AVS Device SDK and Alexa Smart Screen SDK to your Mac.](#download)
-4. [Step 4: Build the AVS Device SDK.](#builddevice)
+4. [Step 4: Build the AVS Device SDK.](#step-4-build-the-avs-device-sdk)
 5. [Step 5: Run the AVS Device SDK sample app.](#rundevice)
 6. [Step 6: Build the APL Core Engine.](#buildcore)
 7. [Step 7: Build the Alexa Smart Screen SDK.](#buildsss)
 8. [Step 8: Run the Alexa Smart Screen SDK sample app.](#runsampleapp)
 
-## [Step 1: Create an AVS device on the Amazon Developer Portal](#securityprofile)
+## [Step 1: Create an AVS device on the Amazon Developer Portal]
 
 One of the prerequisites for using both the AVS Device SDK sample app and the Alexa Smart Screen SDK sample app is to have a test device registered as a placeholder on the Amazon Developer Portal.
 
@@ -44,7 +44,7 @@ Follow the instructions to [Create a Security Profile](https://github.com/alexa/
 
 Make sure that you download and save the `config.json` file for later use.
 
-[Step 2: Set up your development environment on your Mac](#environment)
+[Step 2: Set up your development environment on your Mac]
 
 To set up your development environment on your Mac:
 
