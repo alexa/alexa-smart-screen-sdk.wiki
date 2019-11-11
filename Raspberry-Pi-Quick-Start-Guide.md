@@ -277,7 +277,7 @@ The Alexa Smart Screen SDK depends on WebSocket++, ASIO, NodeJS, npm, and the de
     sudo apt-get install -y nodejs
 ```
 
-## Download and Build the Alexa Smart Screen SDK - ADD PARAMETER EXPLANATIONS
+## Download and build the Alexa Smart Screen SDK
 
 Download the [Alexa Smart Screen SDK](https://github.com/alexa/alexa-smart-screen-sdk).
 
@@ -339,3 +339,7 @@ Download the [Alexa Smart Screen SDK](https://github.com/alexa/alexa-smart-scree
 - Play Jeopardy
 - Open Kayak
 - Open Food Network
+
+## Modify the Smart Screek SDK configuration file for your device 
+
+For guidance on using the config to define your device's visual capabilities, functionality, and supported server communication, see the [Smart Screek SDK Configuration Specification](https://github.com/alexa/alexa-smart-screen-sdk/blob/master/modules/GUI/config/SmartScreenSDKConfig.md).
