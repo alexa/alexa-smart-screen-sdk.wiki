@@ -29,12 +29,12 @@ The following task list outlines the process that you will need to follow to obt
 
 1. [Step 1: Create an AVS device on the developer portal, including a security profile.](#step-1-create-an-avs-device-on-the-amazon-developer-portal)
 2. [Step 2: Set up your development environment on your Mac.](#step-2-set-up-your-development-environment-on-your-mac)
-3. [Step 3: Download the AVS Device SDK and Alexa Smart Screen SDK to your Mac.](#download)
+3. [Step 3: Download the AVS Device SDK and Alexa Smart Screen SDK to your Mac.](#step-3-download-and-configure-the-avs-device-sdk-and-alexa-smart-screen-sdk)
 4. [Step 4: Build the AVS Device SDK.](#step-4-build-the-avs-device-sdk)
-5. [Step 5: Run the AVS Device SDK sample app.](#rundevice)
-6. [Step 6: Build the APL Core Engine.](#buildcore)
-7. [Step 7: Build the Alexa Smart Screen SDK.](#buildsss)
-8. [Step 8: Run the Alexa Smart Screen SDK sample app.](#runsampleapp)
+5. [Step 5: Run the AVS Device SDK sample app.](#step-5-run-the-avs-device-sdk-sample-app)
+6. [Step 6: Build the APL Core Engine.](#step-6-build-the-apl-core-engine)
+7. [Step 7: Build the Alexa Smart Screen SDK.](#step-7-build-the-alexa-smart-screen-sdk)
+8. [Step 8: Run the Alexa Smart Screen SDK sample app.](#step-8-run-the-alexa-smart-screen-sdk-sample-app)
 
 ## Step 1: Create an AVS device on the Amazon Developer Portal
 
@@ -171,7 +171,7 @@ Type the following commands to create the required directories:
       <pre>
       echo export PKG_CONFIG_PATH="/usr/local/opt/libffi/lib/pkgconfig:/_path-to-openssl_/lib/pkgconfig:$PKG_CONFIG_PATH" >> ~/.bash_profile</pre>
 
-## Step 3: Download and configure the AVS Device SDK and Alexa Smart Screen SDK {#download}
+## Step 3: Download and configure the AVS Device SDK and Alexa Smart Screen SDK
 
 1. Clone the git repo for the AVS Device SDK v1.15:
 
@@ -213,7 +213,7 @@ Type the following commands to create the required directories:
 
      <pre>Completed generation of config file: /Users/me/sdk_folder/sdk-build/Integration/AlexaClientSDKConfig.json</pre>
 
-## [Step 4: Build the AVS Device SDK](#builddevice)
+## Step 4: Build the AVS Device SDK
 
 Because the Alexa Smart Screen SDK has several dependencies on the AVS Device SDK, you will need to build the AVS Device SDK and run the AVS Device SDK sample app before attempting to build and run the Alexa Smart Screen SDK and sample app.
 
@@ -316,7 +316,7 @@ To build the AVS Device SDK:
    [ 19%] Built target AttachmentReaderTest
    [ 20%] Built target DialogUXStateAggregatorTest</pre>
 
-## [Step 5: Run the AVS Device SDK sample app](#rundevice)
+## Step 5: Run the AVS Device SDK sample app
 
 To confirm that you have installed and configured everything correctly on your computer, run the AVS Device SDK and try a few test Alexa commands.
 
@@ -364,7 +364,7 @@ You can now test out the sample app with the enabled mic on your laptop:
 * Press **t + Enter** to ask Alexa a question. You do not need to include "Alexa" at the start of your question. For example, try, "What time is it?" or "How is the weather?"
 * Press **q + Enter** to quit and exit the app.
 
-## [Step 6: Build the APL Core Engine](#buildcore)
+## Step 6: Build the APL Core Engine
 
 The Alexa Smart Screen SDK has two components: the APL Core Engine and the SDK itself. You will need to build both of these components before you can run the Smart Screen SDK sample app.
 
@@ -421,7 +421,7 @@ To build the APL Core Engine:
    [ 24%] Built target pegtl-build
    [100%] Built target apl</pre>
 
-## [Step 7: Build the Alexa Smart Screen SDK](#buildsss)
+## Step 7: Build the Alexa Smart Screen SDK
 
 After building the APL Core Engine, build the Alexa Smart Screen SDK itself. You will need to install some additional dependencies for the Smart Screen SDK.
 
@@ -615,7 +615,7 @@ To build the SDK:
 
 **Note**: If you receive any error messages at this step, check the [Alexa Smart Screen SDK Troubleshooting Guide](https://github.com/alexa/alexa-smart-screen-sdk/wiki/Troubleshooting-Guide), which addresses several common build errors for Macs.   
 
-## [Step 8: Run the Alexa Smart Screen SDK sample app](#runsampleapp)
+## Step 8: Run the Alexa Smart Screen SDK sample app
 
 Once you have successfully built the AVS Device SDK, APL Core Engine, and Alexa Smart Screen SDK, you can run and experiment with the Alexa Smart Screen SDK sample app on your Mac.
 
