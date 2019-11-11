@@ -235,6 +235,12 @@ If everything works, you should see a message indicating that audio is recording
 
 ## Download and build the APL Core Engine
 
+The Alexa Smart Screen SDK has two components: the APL Core Engine and the SDK itself. You will need to build both of these components before you can run the Smart Screen SDK sample app.
+
+To learn more about the APL Core Engine, see [APL Core Engine README](https://github.com/alexa/apl-core-library/blob/master/README.md).
+
+To download and build the APL Core Engine:
+
 1. Download the [APL Core Engine](https://github.com/alexa/apl-core-library).
 
 2. Create and enter a `build` directory, configure `cmake`, and build the APL Core Engine as follows:
