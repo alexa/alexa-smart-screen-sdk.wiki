@@ -112,7 +112,7 @@ Once that command has completed, run `make`:
 
 ## Download and build the AVS Device SDK
 
-1. Clone the AVS Device SDK into the `sdk-source` folder as follows:
+1. Clone version 1.15 of the AVS Device SDK into the `sdk-source` folder as follows:
 ```
     cd /home/pi/sdk_folder/sdk-source
     
@@ -241,7 +241,7 @@ To learn more about the APL Core Library, see [APL Core Library README](https://
 
 To download and build the APL Core Library:
 
-1. Download the [APL Core Library](https://github.com/alexa/apl-core-library).
+1. Download version 1.2 of the [APL Core Library](https://github.com/alexa/apl-core-library).
 
 2. Create and enter a `build` directory, configure `cmake`, and build the APL Core Library as follows:
 ```
