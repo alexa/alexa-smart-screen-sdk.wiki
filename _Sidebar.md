@@ -2,10 +2,10 @@
 * [Getting Started](https://github.com/alexa/alexa-smart-screen-sdk/wiki)
 * [Product Overview](https://developer.amazon.com/alexa-voice-service/alexa-smart-screen-sdk)
 
-**Quickstarts**
-* [All Quickstarts](https://github.com/alexa/alexa-smart-screen-sdk/wiki/Quickstarts)
-* [For MacOS](https://github.com/alexa/alexa-smart-screen-sdk/wiki/MacOS-Quick-Start-Guide)
-* [For Raspberry Pi](https://github.com/alexa/alexa-smart-screen-sdk/wiki/Raspberry-Pi-Quick-Start-Guide)
+**Quick Start Guides**
+* [All Quick Start Guides](https://github.com/alexa/alexa-smart-screen-sdk/wiki/Quickstarts)
+* [MacOS Quick Start Guide](https://github.com/alexa/alexa-smart-screen-sdk/wiki/MacOS-Quick-Start-Guide)
+* [Raspberry Pi Quick Start Guide](https://github.com/alexa/alexa-smart-screen-sdk/wiki/Raspberry-Pi-Quick-Start-Guide)
 
 **APIs and Reference**
 * [Alexa Voice Service](https://developer.amazon.com/alexa-voice-service)
