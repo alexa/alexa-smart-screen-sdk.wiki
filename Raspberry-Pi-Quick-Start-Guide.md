@@ -233,19 +233,19 @@ If everything works, you should see a message indicating that audio is recording
 * Press **t + Enter** to ask Alexa a question. You do not need to include "Alexa" at the start of your question. For example, try, "What time is it?" or "How is the weather?"
 * Press **q + Enter** to quit and exit the app.
 
-## Download and build the APL Core Engine
+## Download and build the APL Core Library
 
-The Alexa Smart Screen SDK has two components: the APL Core Engine and the SDK itself. You will need to build both of these components before you can run the Smart Screen SDK sample app.
+The Alexa Smart Screen SDK has two components: the APL Core Library and the SDK itself. You will need to build both of these components before you can run the Smart Screen SDK sample app.
 
-To learn more about the APL Core Engine, see [APL Core Engine README](https://github.com/alexa/apl-core-library/blob/master/README.md).
+To learn more about the APL Core Library, see [APL Core Library README](https://github.com/alexa/apl-core-library/blob/master/README.md).
 
-To download and build the APL Core Engine:
+To download and build the APL Core Library:
 
-1. Download the [APL Core Engine](https://github.com/alexa/apl-core-library).
+1. Download the [APL Core Library](https://github.com/alexa/apl-core-library).
 
-2. Create and enter a `build` directory, configure `cmake`, and build the APL Core Engine as follows:
+2. Create and enter a `build` directory, configure `cmake`, and build the APL Core Library as follows:
 ```
-    cd /home/pi/sdk_folder/APLCoreEngine
+    cd /home/pi/sdk_folder/APLCoreLibrary
     mkdir build
     cd build
     cmake ..
@@ -304,10 +304,10 @@ Download the [Alexa Smart Screen SDK](https://github.com/alexa/alexa-smart-scree
     -DPORTAUDIO=ON -DPORTAUDIO_LIB_PATH=$HOME/sdk_folder/third-party/portaudio/lib/.libs/libportaudio.a \
     -DPORTAUDIO_INCLUDE_DIR=$HOME/sdk_folder/third-party/portaudio/include/ \
     -DAPL_CORE=ON \
-    -DAPLCORE_INCLUDE_DIR=$HOME/sdk_folder/APLCoreEngine/aplcore/include \
-    -DAPLCORE_LIB_DIR=$HOME/sdk_folder/APLCoreEngine/build/aplcore \
-    -DYOGA_INCLUDE_DIR=$HOME/sdk_folder/APLCoreEngine/build/yoga-prefix/src/yoga \
-    -DYOGA_LIB_DIR=$HOME/sdk_folder/APLCoreEngine/build/lib \
+    -DAPLCORE_INCLUDE_DIR=$HOME/sdk_folder/APLCoreLibrary/aplcore/include \
+    -DAPLCORE_LIB_DIR=$HOME/sdk_folder/APLCoreLibrary/build/aplcore \
+    -DYOGA_INCLUDE_DIR=$HOME/sdk_folder/APLCoreLibrary/build/yoga-prefix/src/yoga \
+    -DYOGA_LIB_DIR=$HOME/sdk_folder/APLCoreLibrary/build/lib \
      ../alexa-smart-screen-sdk
 ```
 
