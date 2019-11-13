@@ -667,13 +667,13 @@ To run the sample app:
 
    Alexa responds with the current time.
 
-5. Try a question with a visual component. Click the indicator and ask, "How is the weather?"
+5. Try a question with a visual component. Press and hold the `A` key and ask, "How is the weather?"
 
    Alexa recites and displays the current forecast:
 
 ![](https://m.media-amazon.com/images/G/01/mobile-apps/dex/sssdk/answer_weather._TTH_.png)
 
-6. If you open an interactive skill, you will be able to interact with the skill not only verbally, but through your web browser, as well. For example, click the indicator and ask, "Open Kayak."
+6. If you open an interactive skill, you will be able to interact with the skill not only verbally, but through your web browser, as well. For example, press and hold the `A` key and ask, "Open Kayak."
 
    Alexa opens the Kayak skill in your web browser:
 
