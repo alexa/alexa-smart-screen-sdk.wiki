@@ -3,7 +3,7 @@
 * [Product Overview](https://developer.amazon.com/alexa-voice-service/alexa-smart-screen-sdk)
 
 **Quick Start Guides**
-* [All Quick Start Guides](https://github.com/alexa/alexa-smart-screen-sdk/wiki/Quickstarts)
+* [All Quick Start Guides](https://github.com/alexa/alexa-smart-screen-sdk/wiki/Quick-Start-Guides)
 * [MacOS Quick Start Guide](https://github.com/alexa/alexa-smart-screen-sdk/wiki/MacOS-Quick-Start-Guide)
 * [Raspberry Pi Quick Start Guide](https://github.com/alexa/alexa-smart-screen-sdk/wiki/Raspberry-Pi-Quick-Start-Guide)
 
