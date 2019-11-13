@@ -1,5 +1,3 @@
-# Security Requirements for Smart Screen AVS
-
 ## Smart Screen SDK Builds on the AVS SDK
 
 The Smart Screen SDK builds on the AVS SDK. Commercially distributed devices with the Smart Screen SDK must meet [all of the security requirements for the AVS SDK](https://developer.amazon.com/docs/alexa-voice-service/security-best-practices.html) and the requirements described below. The Smart Screen SDK introduces interprocess communication (IPC) between a new display process "client" and the SDK process "server." In addition to the communication between the client and server, the client also communicates with the user visually, and the server  communicates with the AVS APIs on Amazon servers and manages Alexa state. Both the client and server are "Amazon software." You must protect Amazon software in accordance with the requirement below.
