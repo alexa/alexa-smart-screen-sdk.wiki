@@ -675,13 +675,9 @@ To run the sample app:
 
 6. If you open an interactive skill, you will be able to interact with the skill not only verbally, but through your web browser, as well. For example, press and hold the `A` key and ask, "Open Kayak."
 
-   Alexa opens the Kayak skill in your web browser:
-
-![](https://m.media-amazon.com/images/G/01/mobile-apps/dex/sssdk/kayak._TTH_.png)
+   Alexa opens the Kayak skill in your web browser.
 
 7. Click or say "Search Flights" to browse flights on Kayak:
-
-![](https://m.media-amazon.com/images/G/01/mobile-apps/dex/sssdk/kayak_flights._TTH_.png)
 
 8. Try some of these other questions to explore various Alexa skills:
 
