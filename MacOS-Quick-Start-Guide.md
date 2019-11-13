@@ -677,7 +677,7 @@ To run the sample app:
 
    Alexa opens the Kayak skill in your web browser.
 
-7. Click or say "Search Flights" to browse flights on Kayak:
+7. Click or say "Search Flights" to browse flights on Kayak.
 
 8. Try some of these other questions to explore various Alexa skills:
 
