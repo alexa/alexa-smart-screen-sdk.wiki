@@ -659,13 +659,11 @@ To run the sample app:
 
    Your web browser displays the Alexa Smart Screen splash screen.
 
-![](https://m.media-amazon.com/images/G/01/mobile-apps/dex/sssdk/AlexaSplashScreen.png)
+![](https://m.media-amazon.com/images/G/01/mobile-apps/dex/sssdk/AlexaSplashScreen._TTH_.png)
 
-4. Click the Alexa indicator in the bottom-right corner to interact with Alexa.
+4. Press and hold the `A` key on your keyboard to interact with Alexa.
 
-![](https://m.media-amazon.com/images/G/01/mobile-apps/dex/sssdk/AlexaSplashScreen_ind.png)
-
-   For example, with your mic and speakers enabled, click the indicator and ask, "What time is it?" (You do not need to preface your question with "Alexa".)
+   For example, with your mic and speakers enabled, press and hold the `A` key and ask, "What time is it?" (You do not need to preface your question with "Alexa".)
 
    Alexa responds with the current time.
 
@@ -673,17 +671,17 @@ To run the sample app:
 
    Alexa recites and displays the current forecast:
 
-![](https://m.media-amazon.com/images/G/01/mobile-apps/dex/sssdk/answer_weather.png)
+![](https://m.media-amazon.com/images/G/01/mobile-apps/dex/sssdk/answer_weather._TTH_.png)
 
 6. If you open an interactive skill, you will be able to interact with the skill not only verbally, but through your web browser, as well. For example, click the indicator and ask, "Open Kayak."
 
    Alexa opens the Kayak skill in your web browser:
 
-![](https://m.media-amazon.com/images/G/01/mobile-apps/dex/sssdk/kayak.png)
+![](https://m.media-amazon.com/images/G/01/mobile-apps/dex/sssdk/kayak._TTH_.png)
 
 7. Click or say "Search Flights" to browse flights on Kayak:
 
-![](https://m.media-amazon.com/images/G/01/mobile-apps/dex/sssdk/kayak_flights.png)
+![](https://m.media-amazon.com/images/G/01/mobile-apps/dex/sssdk/kayak_flights._TTH_.png)
 
 8. Try some of these other questions to explore various Alexa skills:
 
