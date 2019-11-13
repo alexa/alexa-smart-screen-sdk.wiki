@@ -1,5 +1,5 @@
 **Alexa Smart Screen SDK**
-* [Getting Started](https://github.com/alexa/alexa-smart-screen-sdk/wiki)
+* [Getting Started](https://github.com/alexa/alexa-smart-screen-sdk/wiki#get-started)
 * [Product Overview](https://developer.amazon.com/alexa-voice-service/alexa-smart-screen-sdk)
 
 **Quick Start Guides**
