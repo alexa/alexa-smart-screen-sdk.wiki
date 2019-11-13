@@ -659,11 +659,7 @@ To run the sample app:
 
    Your web browser displays the Alexa Smart Screen splash screen.
 
-![](https://m.media-amazon.com/images/G/01/mobile-apps/dex/sssdk/AlexaSplashScreen.png)
-
 4. Click the Alexa indicator in the bottom-right corner to interact with Alexa.
-
-![](https://m.media-amazon.com/images/G/01/mobile-apps/dex/sssdk/AlexaSplashScreen_ind.png)
 
    For example, with your mic and speakers enabled, click the indicator and ask, "What time is it?" (You do not need to preface your question with "Alexa".)
 
