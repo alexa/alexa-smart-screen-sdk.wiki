@@ -35,7 +35,6 @@ The following task list outlines the process that you will need to follow to obt
 6. [Step 6: Build the APL Core Engine.](#step-6-build-the-apl-core-engine)
 7. [Step 7: Build the Alexa Smart Screen SDK.](#step-7-build-the-alexa-smart-screen-sdk)
 8. [Step 8: Run the Alexa Smart Screen SDK sample app.](#step-8-run-the-alexa-smart-screen-sdk-sample-app)
-9. [Step 9: Modify the Smart Screek SDK configuration file for your device](#step-9-modify-the-smart-screen-sdk-configuration-file-for-your-device)
 
 ## Step 1: Create an AVS device on the Amazon Developer Portal
 
@@ -692,6 +691,6 @@ To run the sample app:
 
 To learn more about the things that you can try with the Smart Screen SDK, see the [Alexa Presentation Overview](https://developer.amazon.com/docs/alexa-voice-service/avs-apl-overview.html).
 
-## Step 9: Modify the Smart Screek SDK configuration file for your device
+## Modify the Smart Screek SDK configuration file for your device
 
 For guidance on using the config to define your device's visual capabilities, functionality, and supported server communication, see the [Smart Screek SDK Configuration Specification](https://github.com/alexa/alexa-smart-screen-sdk/blob/master/modules/GUI/config/SmartScreenSDKConfig.md).
