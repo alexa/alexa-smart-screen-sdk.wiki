@@ -8,7 +8,7 @@ You can set up the Alexa Smart Screen SDK by using the following Quick Start Gui
 * [MacOS Quick Start Guide](https://github.com/alexa/alexa-smart-screen-sdk/wiki/MacOS-Quick-Start-Guide)
 * [Raspberry Pi Quick Start Guide](https://github.com/alexa/alexa-smart-screen-sdk/wiki/Raspberry-Pi-Quick-Start-Guide) (Raspbian Stretch)
 
-## Architecture
+## SDK Architecture
 
 This diagram illustrates the data flows between components that comprise the Alexa Smart Screen SDK.
 
