@@ -33,7 +33,7 @@ This guide provides step-by-step instructions for setting up the Alexa Smart Scr
 * **USB 2.0 Mini Microphone** - Raspberry Pi does not have a built-in microphone; to interact with Alexa you'll need an external one to plug in.
 * **Earbuds** or **External Speaker** with 3.5mm audio cable
 * **USB Keyboard & Mouse** 
-* **HDMI Monitor** - Alternatively, you can  [remote(SSH)](Setup-SSH-&-VNC) into your Pi.
+* **HDMI Monitor**
 * **Internet connection** - Ethernet or 2.4 GHZ WiFi
 
 ## Register an AVS device on the developer portal and create a security profile
