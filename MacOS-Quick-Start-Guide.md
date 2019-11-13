@@ -36,6 +36,7 @@ The following task list outlines the process that you will need to follow to obt
 7. [Step 7: Build the Alexa Smart Screen SDK.](#step-7-build-the-alexa-smart-screen-sdk)
 8. [Step 8: Run the Alexa Smart Screen SDK sample app.](#step-8-run-the-alexa-smart-screen-sdk-sample-app)
 9. [Step 9: Modify the Smart Screek SDK configuration file for your device](#step-9-modify-the-smart-screen-sdk-configuration-file-for-your-device)
+
 ## Step 1: Create an AVS device on the Amazon Developer Portal
 
 One of the prerequisites for using both the AVS Device SDK sample app and the Alexa Smart Screen SDK sample app is to have a test device registered as a placeholder on the Amazon Developer Portal.
