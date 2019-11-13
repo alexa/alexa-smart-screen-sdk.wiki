@@ -1,6 +1,16 @@
 # Alexa Smart Screen SDK
 
-The Alexa Smart Screen and TV Device SDK extends the [Alexa Device SDK](https://github.com/alexa/avs-device-sdk) to support visual experience capabilities for your Alexa built-in products. You must download and install the [AVS C++ Device SDK](https://github.com/alexa/avs-device-sdk/wiki), the [Alexa Presentation Language](https://developer.amazon.com/docs/alexa-presentation-language/apl-overview.html) (APL) [core-library](https://github.com/alexa/apl-core-library), and a few other dependencies before you can use this SDK.
+The [Alexa Smart Screen SDK](https://developer.amazon.com/alexa-voice-service/alexa-smart-screen-sdk) extends the [AVS Device SDK](https://developer.amazon.com/alexa-voice-service/sdk) to support development for screen-based Alexa Built-in products. This SDK enables device makers to build screen-based products that complement Alexa voice responses with rich visual experiences. 
+
+The Alexa Smart Screen SDK package in this GitHub repo includes:
+* The Alexa Smart Screen SDK
+* The Alexa Presentation Language (APL) Core Library Engine. [APL](https://developer.amazon.com/docs/alexa-presentation-language/apl-overview.html) is the design language that enables multi-modal experiences in visual skills, including images, slideshows, video, vector graphics, and animation.
+* A sample app that demonstrates end-to-end Alexa Smart Screen SDK functionality
+* A GUI web view host for rendering APL documents
+
+The Alexa Smart Screen SDK depends on the following additional GitHub repos:
+* [AVS Device SDK](https://github.com/alexa/avs-device-sdk/wiki)
+* [APL Core Library](https://github.com/alexa/apl-core-library)
 
 ## Get Started
 
