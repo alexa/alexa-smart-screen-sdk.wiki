@@ -246,14 +246,14 @@ To download and build the APL Core Library:
 1. Download version 1.2 of the [APL Core Library](https://github.com/alexa/apl-core-library) as follows:
 ```
     cd /home/pi/sdk_folder
-    mkdir APLCoreLibrary
-    cd APLCoreLibrary
+    mkdir apl-core-library
+    cd apl-core-library
     git clone --single-branch --branch v1.2 git://github.com/alexa/apl-core-library.git
 ```
 
 2. Create and enter a `build` directory, configure `cmake`, and build the APL Core Library as follows:
 ```
-    cd /home/pi/sdk_folder/APLCoreLibrary
+    cd /home/pi/sdk_folder/apl-core-library
     mkdir build
     cd build
     cmake ..
@@ -293,16 +293,23 @@ The Alexa Smart Screen SDK depends on WebSocket++, ASIO, NodeJS, npm, and the de
 
 ## Download and build the Alexa Smart Screen SDK
 
-Download the [Alexa Smart Screen SDK](https://github.com/alexa/alexa-smart-screen-sdk).
+1. Download the Alexa Smart Screen SDK as follows:
+```
+    cd /home/pi/sdk_folder
+    
+    mkdir alexa-smart-screen-sdk
+    cd alexa-smart-screen-sdk
+    git clone git://github.com/alexa/alexa-smart-screen-sdk.git
+```
 
-1. Create a `build` folder for the Alexa Smart Screen SDK, for example:
+2. Create a `build` folder for the Alexa Smart Screen SDK, for example:
 ```
     cd /home/pi/sdk_folder
     mkdir ss-build
     cd ss-build
 ```
 
-2. Configure `cmake` as follows:
+3. Configure `cmake` as follows:
 ```
     cmake -DCMAKE_PREFIX_PATH=$HOME/sdk_folder/sdk-install \
     -DWEBSOCKETPP_INCLUDE_DIR=$HOME/sdk_folder/third-party/websocketpp-0.8.1 \
@@ -312,14 +319,14 @@ Download the [Alexa Smart Screen SDK](https://github.com/alexa/alexa-smart-scree
     -DPORTAUDIO=ON -DPORTAUDIO_LIB_PATH=$HOME/sdk_folder/third-party/portaudio/lib/.libs/libportaudio.a \
     -DPORTAUDIO_INCLUDE_DIR=$HOME/sdk_folder/third-party/portaudio/include/ \
     -DAPL_CORE=ON \
-    -DAPLCORE_INCLUDE_DIR=$HOME/sdk_folder/APLCoreLibrary/aplcore/include \
-    -DAPLCORE_LIB_DIR=$HOME/sdk_folder/APLCoreLibrary/build/aplcore \
-    -DYOGA_INCLUDE_DIR=$HOME/sdk_folder/APLCoreLibrary/build/yoga-prefix/src/yoga \
-    -DYOGA_LIB_DIR=$HOME/sdk_folder/APLCoreLibrary/build/lib \
+    -DAPLCORE_INCLUDE_DIR=$HOME/sdk_folder/apl-core-library/aplcore/include \
+    -DAPLCORE_LIB_DIR=$HOME/sdk_folder/apl-core-library/build/aplcore \
+    -DYOGA_INCLUDE_DIR=$HOME/sdk_folder/apl-core-library/build/yoga-prefix/src/yoga \
+    -DYOGA_LIB_DIR=$HOME/sdk_folder/apl-core-library/build/lib \
      ../alexa-smart-screen-sdk
 ```
 
-3. Build the Alexa Smart Screen SDK as follows:
+4. Build the Alexa Smart Screen SDK as follows:
 ```
     make
 ```
@@ -330,8 +337,8 @@ Download the [Alexa Smart Screen SDK](https://github.com/alexa/alexa-smart-scree
 ```
     cd /home/pi/sdk_folder/ss-build
     PA_ALSA_PLUGHW=1 ./modules/Alexa/SampleApp/src/SampleApp -C 
-    /home/pi/sdk_folder/sdk-build/AlexaClientSDKConfig.json -C
-    /home/pi/sdk_folder/alexaSmartScreenSDK/modules/GUI/config/SmartScreenSDKConfig.json -L DEBUG9
+    /home/pi/sdk_folder/sdk-build/Integration/AlexaClientSDKConfig.json -C
+    /home/pi/sdk_folder/alexa-smart-screen-sdk/modules/GUI/config/SmartScreenSDKConfig.json -L DEBUG9
 ```
 
 2. The first time you run the sample app, you'll need to follow the instruction shown in the console to authorize Alexa with your account.
@@ -354,6 +361,6 @@ Download the [Alexa Smart Screen SDK](https://github.com/alexa/alexa-smart-scree
 - Open Kayak
 - Open Food Network
 
-## Modify the Smart Screek SDK configuration file for your device 
+## Modify the Smart Screen SDK configuration file for your device 
 
 For guidance on using the config to define your device's visual capabilities, functionality, and supported server communication, see the [Smart Screek SDK Configuration Specification](https://github.com/alexa/alexa-smart-screen-sdk/blob/master/modules/GUI/config/SmartScreenSDKConfig.md).
