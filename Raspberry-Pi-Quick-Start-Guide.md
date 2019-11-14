@@ -338,8 +338,10 @@ The Alexa Smart Screen SDK depends on WebSocket++, ASIO, NodeJS, npm, and the de
     cd /home/pi/sdk_folder/ss-build
     PA_ALSA_PLUGHW=1 ./modules/Alexa/SampleApp/src/SampleApp -C 
     /home/pi/sdk_folder/sdk-build/Integration/AlexaClientSDKConfig.json -C
-    /home/pi/sdk_folder/alexa-smart-screen-sdk/modules/GUI/config/SmartScreenSDKConfig.json -L DEBUG9
+    /home/pi/sdk_folder/alexa-smart-screen-sdk/modules/GUI/config/SmartScreenSDKConfig.json -L INFO
 ```
+
+If you receive any error messages at this step, check the [Alexa Smart Screen SDK Troubleshooting Guide](https://github.com/alexa/alexa-smart-screen-sdk/wiki/Troubleshooting-Guide), which addresses several common sample app execution errors. You can also try running the sample again, changing the verbosity level from `INFO` to `DEBUG9`.
 
 2. The first time you run the sample app, you'll need to follow the instruction shown in the console to authorize Alexa with your account.
 
