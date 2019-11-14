@@ -65,7 +65,7 @@ All Alexa products should adopt the [Security Best Practices for Alexa](https://
 
 ### Add voice chrome
 
-The default implementation provides information on Alexa states, which you can use to create voice chrome. Be sure to follow the [AVS Voice Chrome guidelines](https://developer.amazon.com/docs/alexa-voice-service/ux-design-attention.html#chrome).
+The default implementation provides information on [Alexa states](https://github.com/alexa/alexa-smart-screen-sdk/blob/master/modules/GUI/SDK-GUI-API.md#alexastatechanged), which you can use to create voice chrome. Be sure to follow the [AVS Voice Chrome guidelines](https://developer.amazon.com/docs/alexa-voice-service/ux-design-attention.html#chrome).
 
 ### Run the GUI client with predefined device visual characteristics and GUI client configurations
 
