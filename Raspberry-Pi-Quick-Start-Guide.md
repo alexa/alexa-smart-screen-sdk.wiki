@@ -103,7 +103,7 @@ Second, PortAudio is required to record microphone data. Run this command to ins
 
 Once that command has completed, run `make`:
 ```
-    /home/pi/sdk_folder/third-party/portaudio
+    cd /home/pi/sdk_folder/third-party/portaudio
     make
 ```
 
