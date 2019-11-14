@@ -5,7 +5,7 @@ The [Alexa Smart Screen SDK](https://developer.amazon.com/alexa-voice-service/al
 The Alexa Smart Screen SDK package in this GitHub repo includes:
 * The Alexa Smart Screen SDK
 * A sample app that demonstrates end-to-end Alexa Smart Screen SDK functionality
-* A GUI web view host for rendering APL documents
+* A GUI web app that handles presentation of Alexa visual responses
 
 The Alexa Smart Screen SDK depends on the following additional GitHub repos:
 * [AVS Device SDK](https://github.com/alexa/avs-device-sdk/wiki)
