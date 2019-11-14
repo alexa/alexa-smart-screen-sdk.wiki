@@ -75,7 +75,8 @@ You can pass any of them as an extra config file argument after the main Smart S
     cd /home/pi/sdk_folder/ss-build
     PA_ALSA_PLUGHW=1 ./modules/Alexa/SampleApp/src/SampleApp -C 
     /home/pi/sdk_folder/sdk-build/Integration/AlexaClientSDKConfig.json -C
-    /home/pi/sdk_folder/alexa-smart-screen-sdk/modules/GUI/config/SmartScreenSDKConfig.json -L DEBUG9
+    /home/pi/sdk_folder/alexa-smart-screen-sdk/modules/GUI/config/SmartScreenSDKConfig.json -C
+    ./modules/GUI/config/guiConfigSamples/GuiConfigSample_TvOverlayPortrait.json -L INFO
 ```
 
 ### Remote control support
