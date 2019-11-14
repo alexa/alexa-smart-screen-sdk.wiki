@@ -18,7 +18,7 @@ This guide provides step-by-step instructions for setting up the Alexa Smart Scr
   * 1 GB, 300 MB available for Alexa (100 MB when a running browser can be reused)
 
 ### Operating System
-* **Raspbian Stretch With Desktop** - You'll need to run [Raspbian Stretch with Desktop](https://downloads.raspberrypi.org/raspbian/images/raspbian-2019-04-09/2019-04-08-raspbian-stretch.zip) to successfully complete this procedure.
+* **Raspbian Stretch With Desktop** - You'll need to download [Raspbian Stretch with Desktop](https://downloads.raspberrypi.org/raspbian/images/raspbian-2019-04-09/2019-04-08-raspbian-stretch.zip) and [install it on your Raspberry Pi](https://www.raspberrypi.org/documentation/installation/installing-images/README.md) to successfully complete this procedure.
    **NOTE**: **Raspbian Buster** is not currently supported.  
 
 ### Browser
