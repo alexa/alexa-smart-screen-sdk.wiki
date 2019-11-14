@@ -4,7 +4,6 @@ The [Alexa Smart Screen SDK](https://developer.amazon.com/alexa-voice-service/al
 
 The Alexa Smart Screen SDK package in this GitHub repo includes:
 * The Alexa Smart Screen SDK
-* The Alexa Presentation Language (APL) Core Library Engine. [APL](https://developer.amazon.com/docs/alexa-presentation-language/apl-overview.html) is the design language that enables multi-modal experiences in visual skills, including images, slideshows, video, vector graphics, and animation.
 * A sample app that demonstrates end-to-end Alexa Smart Screen SDK functionality
 * A GUI web view host for rendering APL documents
 
