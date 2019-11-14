@@ -70,7 +70,13 @@ The default implementation provides information on Alexa states, which you can u
 ### Run the GUI client with predefined device visual characteristics and GUI client configurations
 
 We provide 4 different sample configuration files of predefined device visual characteristics and GUI client configurations. This can be found under `modules/GUI/config/guiConfigSamples`. To enable a predefined configuration, 
-You can pass any of them as an extra config file argument after the main Smart Screen SDK config file argument when running the Sample App. 
+You can pass any of them as an extra config file argument after the main Smart Screen SDK config file argument when running the Sample App, for example:
+```
+    cd /home/pi/sdk_folder/ss-build
+    PA_ALSA_PLUGHW=1 ./modules/Alexa/SampleApp/src/SampleApp -C 
+    /home/pi/sdk_folder/sdk-build/Integration/AlexaClientSDKConfig.json -C
+    /home/pi/sdk_folder/alexa-smart-screen-sdk/modules/GUI/config/SmartScreenSDKConfig.json -L DEBUG9
+```
 
 ### Remote control support
 
