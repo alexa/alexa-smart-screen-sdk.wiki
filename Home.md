@@ -65,12 +65,11 @@ All Alexa products should adopt the [Security Best Practices for Alexa](https://
 
 ### Add voice chrome
 
-The default implementation provides information on [Alexa state](./modules/GUI/SDK-GUI-API.md#alexastatechanged), which you can use to create voice chrome. Be sure to follow the [AVS Voice Chrome guidelines](https://developer.amazon.com/docs/alexa-voice-service/ux-design-attention.html#chrome).
+The default implementation provides information on [Alexa state](https://github.com/alexa/alexa-smart-screen-sdk/blob/master/modules/GUI/SDK-GUI-API.md#alexastatechanged), which you can use to create voice chrome. Be sure to follow the [AVS Voice Chrome guidelines](https://developer.amazon.com/docs/alexa-voice-service/ux-design-attention.html#chrome).
 
 ### Run the GUI client with predefined device visual characteristics and GUI client configurations
 
-We provide 4 different sample configuration files of predefined device visual characteristics and GUI client configurations. This can be found under `modules/GUI/config/guiConfigSamples`. To enable a predefined configuration, 
-We can provide four different sample configuration files containing predefined device visual characteristics and GUI client configurations. These can be found under `modules/GUI/config/guiConfigSamples`.
+We provide four different sample configuration files containing predefined device visual characteristics and GUI client configurations. These can be found under `modules/GUI/config/guiConfigSamples`.
 You can pass any of them as an extra config file argument after the main Smart Screen SDK config file argument when running the Sample App, for example:
 ```
     cd <pathTo>/ss-build
