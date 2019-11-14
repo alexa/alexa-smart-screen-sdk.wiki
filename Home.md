@@ -63,6 +63,10 @@ All Alexa products should adopt the [Security Best Practices for Alexa](https://
 
 ## Optional Configurations
 
+### Add voice chrome
+
+The default implementation provides information on Alexa states, which you can use to create voice chrome. Be sure to follow the [AVS Voice Chrome guidelines](https://developer.amazon.com/docs/alexa-voice-service/ux-design-attention.html#chrome).
+
 ### Run the GUI client with predefined device visual characteristics and GUI client configurations
 
 We provide 4 different sample configuration files of predefined device visual characteristics and GUI client configurations. This can be found under `modules/GUI/config/guiConfigSamples`. To enable a predefined configuration, 
