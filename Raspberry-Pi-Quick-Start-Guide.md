@@ -242,7 +242,13 @@ To learn more about the APL Core Library, see [APL Core Library README](https://
 
 To download and build the APL Core Library:
 
-1. Download version 1.2 of the [APL Core Library](https://github.com/alexa/apl-core-library).
+1. Download version 1.2 of the [APL Core Library](https://github.com/alexa/apl-core-library) as follows:
+```
+    cd /home/pi/sdk_folder
+    mkdir APLCoreLibrary
+    cd APLCoreLibrary
+    git clone --single-branch --branch v1.2 git://github.com/alexa/apl-core-library.git
+```
 
 2. Create and enter a `build` directory, configure `cmake`, and build the APL Core Library as follows:
 ```
