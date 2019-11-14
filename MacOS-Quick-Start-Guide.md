@@ -185,34 +185,6 @@ Type the following commands to create the required directories:
 
 3. Unzip `master.zip`.
 
-4. Generate the `AlexaClientSDKConfig.json` file to be used by the sample apps for the SDKs.
-
-   1. Navigate to the AVS SDK install directory:
-
-      <pre>cd ~/sdk_folder/avs-device-sdk/tools/Install</pre>
-
-   2. Run the genConfig.sh configuration script. Replace `path-to-config.json` with the config.json file that you downloaded from your security profile earlier, and replace `device-serial-number` with the serial number for the test device that you registered on the Developer Profile that corresponds to the `config.json` file.
-
-    <pre>
-    bash genConfig.sh path-to-config.json \
-    device-serial-number \
-    $HOME/sdk_folder/db \
-    $HOME/sdk_folder/avs-device-sdk \
-    $HOME/sdk_folder/sdk-build/Integration/AlexaClientSDKConfig.json</pre>
-
-    For example:
-
-     <pre>
-     bash genConfig.sh /Users/me/my_project/source/avs-device-sdk/tools/Install/config.json \
-     > SDKTestProduct \
-     > $HOME/sdk_folder/db \
-     > $HOME/sdk_folder/avs-device-sdk \
-     > $HOME/sdk_folder/sdk-build/Integration/AlexaClientSDKConfig.json</pre>
-
-     The terminal window displays confirmation the configuration file was successfully created:
-
-     <pre>Completed generation of config file: /Users/me/sdk_folder/sdk-build/Integration/AlexaClientSDKConfig.json</pre>
-
 ## Step 4: Build the AVS Device SDK
 
 Because the Alexa Smart Screen SDK has several dependencies on the AVS Device SDK, you will need to build the AVS Device SDK and run the AVS Device SDK sample app before attempting to build and run the Alexa Smart Screen SDK and sample app.
@@ -315,6 +287,34 @@ To build the AVS Device SDK:
    [ 19%] Built target AttachmentUtilsTest
    [ 19%] Built target AttachmentReaderTest
    [ 20%] Built target DialogUXStateAggregatorTest</pre>
+
+5. Generate the `AlexaClientSDKConfig.json` file to be used by the sample apps for the SDKs.
+
+   1. Navigate to the AVS SDK install directory:
+
+      <pre>cd ~/sdk_folder/avs-device-sdk/tools/Install</pre>
+
+   2. Run the genConfig.sh configuration script. Replace `path-to-config.json` with the config.json file that you downloaded from your security profile earlier, and replace `device-serial-number` with the serial number for the test device that you registered on the Developer Profile that corresponds to the `config.json` file.
+
+    <pre>
+    bash genConfig.sh path-to-config.json \
+    device-serial-number \
+    $HOME/sdk_folder/db \
+    $HOME/sdk_folder/avs-device-sdk \
+    $HOME/sdk_folder/sdk-build/Integration/AlexaClientSDKConfig.json</pre>
+
+    For example:
+
+     <pre>
+     bash genConfig.sh /Users/me/my_project/source/avs-device-sdk/tools/Install/config.json \
+     > SDKTestProduct \
+     > $HOME/sdk_folder/db \
+     > $HOME/sdk_folder/avs-device-sdk \
+     > $HOME/sdk_folder/sdk-build/Integration/AlexaClientSDKConfig.json</pre>
+
+     The terminal window displays confirmation the configuration file was successfully created:
+
+     <pre>Completed generation of config file: /Users/me/sdk_folder/sdk-build/Integration/AlexaClientSDKConfig.json</pre>
 
 ## Step 5: Run the AVS Device SDK sample app
 
