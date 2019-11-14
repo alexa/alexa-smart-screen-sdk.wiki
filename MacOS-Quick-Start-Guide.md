@@ -629,7 +629,7 @@ To run the sample app:
 
    <pre>./modules/Alexa/SampleApp/src/SampleApp -C ~/sdk_folder/sdk-build/Integration/AlexaClientSDKConfig.json -C ~/sdk_folder/sdk-build/Integration/SmartScreenSDKConfig.json -L INFO</pre>
 
-   If you receive any error messages at this step, check the Alexa Smart Screen SDK Troubleshooting Guide, which addresses several common sample app execution errors for Macs. You can also try running the sample again, changing the verbosity level from `INFO` to `DEBUG9`.
+   If you receive any error messages at this step, check the [Alexa Smart Screen SDK Troubleshooting Guide](https://github.com/alexa/alexa-smart-screen-sdk/wiki/Troubleshooting-Guide), which addresses several common sample app execution errors for Macs. You can also try running the sample again, changing the verbosity level from `INFO` to `DEBUG9`.
 
    When the app successfully initializes and runs, your terminal window will display scrolling text output similar to the following truncated example:
 
