@@ -4,7 +4,7 @@ This guide provides step-by-step instructions for setting up the Alexa Smart Scr
 
 ## Required Hardware and Software
 
-### Raspberry Pi 3 Model B or equivalent
+### Raspberry Pi 3 Model B
 * CPU
   * Quad Core
   * 1.2 GHz
