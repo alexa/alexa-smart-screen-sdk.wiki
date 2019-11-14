@@ -1,4 +1,4 @@
-This guide provides step-by-step instructions for setting up the Alexa Smart Screen SDK on a Raspberry Pi 3 Model B running [Raspbian Stretch with Desktop](https://www.raspberrypi.org/downloads/raspbian/). The instructions on this page will guide you through obtaining the SDK, installing and building the SDK, and running the included sample app.
+This guide provides step-by-step instructions for setting up the Alexa Smart Screen SDK on a Raspberry Pi 3 Model B running [Raspbian Stretch with Desktop](https://downloads.raspberrypi.org/raspbian/images/raspbian-2019-04-09/2019-04-08-raspbian-stretch.zip). The instructions on this page will guide you through obtaining the SDK, installing and building the SDK, and running the included sample app.
 
 **Note**: If you receive any error messages as you perform the steps below, check the [Troubleshooting Guide](https://github.com/alexa/alexa-smart-screen-sdk/wiki/Troubleshooting-Guide), which addresses several common build errors.
 
@@ -18,7 +18,7 @@ This guide provides step-by-step instructions for setting up the Alexa Smart Scr
   * 1 GB, 300 MB available for Alexa (100 MB when a running browser can be reused)
 
 ### Operating System
-* **Raspbian Stretch With Desktop** - You'll need to run [Raspbian Stretch](https://www.raspberrypi.org/blog/raspbian-stretch/) to successfully complete this procedure.
+* **Raspbian Stretch With Desktop** - You'll need to run [Raspbian Stretch with Desktop](https://downloads.raspberrypi.org/raspbian/images/raspbian-2019-04-09/2019-04-08-raspbian-stretch.zip) to successfully complete this procedure.
    **NOTE**: **Raspbian Buster** is not currently supported.  
 
 ### Browser
@@ -102,6 +102,7 @@ Second, PortAudio is required to record microphone data. Run this command to ins
 
 Once that command has completed, run `make`:
 ```
+    /home/pi/sdk_folder/third-party/portaudio
     make
 ```
 
@@ -198,7 +199,7 @@ If everything works, you should see a message indicating that audio is recording
 1. To confirm that you have installed and configured the AVS Device SDK, run the AVS Device SDK sample app and try a few test Alexa commands:
 ```
     cd /home/pi/sdk_folder/sdk-build
-    PA_ALSA_PLUGHW=1 ./SampleApp /home/pi/sdk_folder/sdk-build/Integration/AlexaClientSDKConfig.json DEBUG9
+    PA_ALSA_PLUGHW=1 ./SampleApp/src/SampleApp ./Integration/AlexaClientSDKConfig.json DEBUG9
 ```
 
 2. Wait for the sample app to display a message like this:
