@@ -22,6 +22,7 @@ This guide provides step-by-step instructions for setting up the Alexa Smart Scr
    **NOTE**: **Raspbian Buster** is not currently supported.  
 
 ### Browser
+A browser built on the Webkit/Chromium-based web engine that supports the following features:
 * ECMAScript 2015, ECMAScript 6 ([ES6](https://en.wikipedia.org/wiki/ECMAScript#6th_Edition_-_ECMAScript_2015))
 * HTTP/2 ([RFC 7540](https://tools.ietf.org/html/rfc7540))
 * HTML5 Webkit/Chromium-based web engine
