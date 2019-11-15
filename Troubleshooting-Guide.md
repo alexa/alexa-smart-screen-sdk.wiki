@@ -198,10 +198,31 @@ sudo apt install libcurl4-openssl-dev libssl-dev
 
 When you click the Alexa logo in your web browser and speak into the microphone on my Pi, you see `"Listening..."`  and `"Thinking..."`, but then nothing happens.
 
-### Resolution
+### Resolution 1
 
 Your microphone may be turned off. If so, you'll need to turn it on as follows:
 
 1. In the upper right corner of the Raspberry Pi screen, right-click the speaker icon and choose **USB Device Settings**.
+2. In the dialog box, set the ***Sound card*** to ***USB PnP Sound Device (Alsa  mixer)***.
+3. Under the ***Microphone***  level setting, you'll see a dot that's either black or red. If it's black, that means the microphone is turned off. Click the dot, and it should turn red to indicate that the microphone is turned on.
+
+### Resolution 2
+
+If you are using a USB microphone and earbuds, try this:
+
+1. Replace the contents of your `~/.asoundrc` with the following:
+```
+    pcm.!default {
+        type hw
+        card 0
+    }
+    ctl.!default {
+        type hw
+        card 0
+        }
+    }
+```
+2. In the upper right corner of the Raspberry Pi screen, right-click the speaker icon and choose **Analog**.
+2. Right-click the speaker icon again and choose **USB Device Settings**.
 2. In the dialog box, set the ***Sound card*** to ***USB PnP Sound Device (Alsa  mixer)***.
 3. Under the ***Microphone***  level setting, you'll see a dot that's either black or red. If it's black, that means the microphone is turned off. Click the dot, and it should turn red to indicate that the microphone is turned on.
