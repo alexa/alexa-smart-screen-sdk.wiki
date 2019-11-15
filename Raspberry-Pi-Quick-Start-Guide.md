@@ -171,7 +171,7 @@ Once that command has completed, run `make`:
 
 ## Configure the microphone and speaker
 
-1. A fresh Raspbian Stretch image requires updates to the `~/.asoundrc` file before you can test the microphone. If there is no `~/.asoundrc` file, create an empty one. Open `~/.asoundrc` in a text editor, replace the contents with the following lines, and save the file:
+A fresh Raspbian Stretch image requires updates to the `~/.asoundrc` file before you can test the microphone. If there is no `~/.asoundrc` file, create an empty one. Open `~/.asoundrc` in a text editor, replace the contents with the following lines, and save the file:
 ```
     pcm.!default {
       type asym
@@ -185,15 +185,6 @@ Once that command has completed, run `make`:
       }
     }
 ```
-
-2. To ensure the microphone is capturing audio data, run this command:
-
-```
-    sudo apt-get install sox -y && rec test.wav
-```
-
-If everything works, you should see a message indicating that audio is recording. To exit, type Ctrl-C.
-
 
 ## Verify the AVS Device SDK build
 
