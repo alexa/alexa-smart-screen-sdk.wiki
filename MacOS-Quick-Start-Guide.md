@@ -32,7 +32,7 @@ The following task list outlines the process that you will need to follow to obt
 3. [Step 3: Download the AVS Device SDK and Alexa Smart Screen SDK to your Mac.](#step-3-download-and-configure-the-avs-device-sdk-and-alexa-smart-screen-sdk)
 4. [Step 4: Build the AVS Device SDK.](#step-4-build-the-avs-device-sdk)
 5. [Step 5: Run the AVS Device SDK sample app.](#step-5-run-the-avs-device-sdk-sample-app)
-6. [Step 6: Build the APL Core Engine.](#step-6-build-the-apl-core-engine)
+6. [Step 6: Build the APL Core Library.](#step-6-build-the-apl-core-library)
 7. [Step 7: Build the Alexa Smart Screen SDK.](#step-7-build-the-alexa-smart-screen-sdk)
 8. [Step 8: Run the Alexa Smart Screen SDK sample app.](#step-8-run-the-alexa-smart-screen-sdk-sample-app)
 
@@ -370,19 +370,19 @@ You can now test out the sample app with the enabled mic on your laptop:
 * Press **t + Enter** to ask Alexa a question. You do not need to include "Alexa" at the start of your question. For example, try, "What time is it?" or "How is the weather?"
 * Press **q + Enter** to quit and exit the app.
 
-## Step 6: Build the APL Core Engine
+## Step 6: Build the APL Core Library
 
-The Alexa Smart Screen SDK has two components: the APL Core Engine and the SDK itself. You will need to build both of these components before you can run the Smart Screen SDK sample app.
+The Alexa Smart Screen SDK has two components: the APL Core Library and the SDK itself. You will need to build both of these components before you can run the Smart Screen SDK sample app.
 
-To learn more about the APL Core Engine, see [APL Core Engine README](https://github.com/alexa/apl-core-library/blob/master/README.md).
+To learn more about the APL Core Library, see [APL Core Library README](https://github.com/alexa/apl-core-library/blob/master/README.md).
 
-To build the APL Core Engine:
+To build the APL Core Library:
 
-1. Navigate to the APL Core Engine directory:
+1. Navigate to the APL Core Library directory:
 
-   <pre>cd ~/sdk_folder/APLCoreEngine</pre>
+   <pre>cd ~/sdk_folder/APLCoreLibrary</pre>
 
-2. Create and enter a build directory for the Core Engine:
+2. Create and enter a build directory for the APL Core Library:
 
     <pre>
     mkdir build
@@ -412,9 +412,9 @@ To build the APL Core Engine:
    Building documentation
    -- Configuring done
    -- Generating done
-   -- Build files have been written to: /Users/me/sdk_folder/APLCoreEngine/build</pre>
+   -- Build files have been written to: /Users/me/sdk_folder/APLCoreLibrary/build</pre>
 
-4. Build the APL Core Engine:
+4. Build the APL Core Library:
 
    <pre>make</pre>
 
@@ -429,7 +429,7 @@ To build the APL Core Engine:
 
 ## Step 7: Build the Alexa Smart Screen SDK
 
-After building the APL Core Engine, build the Alexa Smart Screen SDK itself. You will need to install some additional dependencies for the Smart Screen SDK.
+After building the APL Core Library, build the Alexa Smart Screen SDK itself. You will need to install a few additional dependencies for the Smart Screen SDK.
 
 To build the SDK:
 
@@ -503,10 +503,10 @@ To build the SDK:
    -DPORTAUDIO=ON -DPORTAUDIO_LIB_PATH=$HOME/sdk_folder/third-party/portaudio/lib/.libs/libportaudio.a \
    -DPORTAUDIO_INCLUDE_DIR=$HOME/sdk_folder/third-party/portaudio/include/ \
    -DAPL_CORE=ON \
-   -DAPLCORE_INCLUDE_DIR=$HOME/sdk_folder/APLCoreEngine/aplcore/include \
-   -DAPLCORE_LIB_DIR=$HOME/sdk_folder/APLCoreEngine/build/aplcore \
-   -DYOGA_INCLUDE_DIR=$HOME/sdk_folder/APLCoreEngine/build/yoga-prefix/src/yoga \
-   -DYOGA_LIB_DIR=$HOME/sdk_folder/APLCoreEngine/build/lib \
+   -DAPLCORE_INCLUDE_DIR=$HOME/sdk_folder/APLCoreLibrary/aplcore/include \
+   -DAPLCORE_LIB_DIR=$HOME/sdk_folder/APLCoreLibrary/build/aplcore \
+   -DYOGA_INCLUDE_DIR=$HOME/sdk_folder/APLCoreLibrary/build/yoga-prefix/src/yoga \
+   -DYOGA_LIB_DIR=$HOME/sdk_folder/APLCoreLibrary/build/lib \
    ../Alexa-smart-screen-sdk-for-linux</pre>
 
    The following example shows truncated output from cmake:
@@ -623,7 +623,7 @@ To build the SDK:
 
 ## Step 8: Run the Alexa Smart Screen SDK sample app
 
-Once you have successfully built the AVS Device SDK, APL Core Engine, and Alexa Smart Screen SDK, you can run and experiment with the Alexa Smart Screen SDK sample app on your Mac.
+Once you have successfully built the AVS Device SDK, APL Core Library, and Alexa Smart Screen SDK, you can run and experiment with the Alexa Smart Screen SDK sample app on your Mac.
 
 To run the sample app:
 
