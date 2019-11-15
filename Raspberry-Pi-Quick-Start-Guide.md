@@ -264,7 +264,6 @@ The Alexa Smart Screen SDK depends on WebSocket++, ASIO, NodeJS, npm, and the de
     cd /home/pi/sdk_folder/third-party
     wget https://github.com/zaphoyd/websocketpp/archive/0.8.1.tar.gz -O websocketpp-0.8.1.tar.gz
     tar -xvzf websocketpp-0.8.1.tar.gz
-    sudo apt-get -y install libasio-dev --no-install-recommends
 ```
 
 2. Install ASIO as follows:
