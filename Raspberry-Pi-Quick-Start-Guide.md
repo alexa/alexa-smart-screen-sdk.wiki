@@ -338,9 +338,9 @@ If you receive any error messages at this step, check the [Alexa Smart Screen SD
     file:///home/pi/sdk_folder/ss-build/modules/GUI/index.html
 ```
 
-5. Press the `T` key on the keyboard. You'll see the status message "Listening...".
+5. Press and hold the `A` key on the keyboard. You'll see the status message "Listening...".
 
-6. Try speaking to Alexa, using skills such as the following.
+6. While pressing the `A` key, try speaking to Alexa, using skills such as the following.
    **NOTE**: If you try more than one skill, be sure to exit each one by saying "Stop" or "Cancel" or "Quit" before trying the next one.
 - What's the weather?
 - Tell me a joke
