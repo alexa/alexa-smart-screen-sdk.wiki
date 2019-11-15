@@ -237,8 +237,6 @@ To download and build the APL Core Library:
 1. Download version 1.2 of the [APL Core Library](https://github.com/alexa/apl-core-library) as follows:
 ```
     cd /home/pi/sdk_folder
-    mkdir apl-core-library
-    cd apl-core-library
     git clone --single-branch --branch v1.2 git://github.com/alexa/apl-core-library.git
 ```
 
@@ -288,8 +286,6 @@ The Alexa Smart Screen SDK depends on WebSocket++, ASIO, NodeJS, npm, and the de
 ```
     cd /home/pi/sdk_folder
     
-    mkdir alexa-smart-screen-sdk
-    cd alexa-smart-screen-sdk
     git clone git://github.com/alexa/alexa-smart-screen-sdk.git
 ```
 
