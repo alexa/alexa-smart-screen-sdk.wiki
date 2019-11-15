@@ -179,11 +179,17 @@ Type the following commands to create the required directories:
     cd ~/sdk_folder
     git clone --single-branch --branch v1.15 git://github.com/alexa/avs-device-sdk.git</pre>
 
-2. Download the APLCoreEngine and Smart Screen SDK:
+2. Clone the git repo for version 1.2 of the [APL Core Library](https://github.com/alexa/apl-core-library):
 
-   [Alexa Smart Screen SDK Master ZIP File](https://github.com/alexa/alexa-smart-screen-sdk/archive/master.zip)
+   <pre>
+    cd ~/sdk_folder   
+    git clone --single-branch --branch v1.2 git://github.com/alexa/apl-core-library.git</pre>
 
-3. Unzip `master.zip`.
+3. Clone the git repo for the Alexa Smart Screen SDK:
+
+<pre>
+    cd ~/sdk_folder   
+    git clone git://github.com/alexa/alexa-smart-screen-sdk.git</pre>
 
 ## Step 4: Build the AVS Device SDK
 
