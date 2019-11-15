@@ -16,6 +16,7 @@ The Alexa Smart Screen SDK depends on the following additional GitHub repos:
 You can set up the Alexa Smart Screen SDK by using the following Quick Start Guides:
 * [MacOS Quick Start Guide](https://github.com/alexa/alexa-smart-screen-sdk/wiki/MacOS-Quick-Start-Guide)
 * [Raspberry Pi Quick Start Guide](https://github.com/alexa/alexa-smart-screen-sdk/wiki/Raspberry-Pi-Quick-Start-Guide) (Raspbian Stretch)
+* [Ubuntu Quick Start Guide](https://github.com/alexa/alexa-smart-screen-sdk/wiki/Ubuntu-Quick-Start-Guide)
 
 You can also create your device prototype by using an [Amazon-qualified development kit](https://developer.amazon.com/en-US/alexa/alexa-voice-service/dev-kits) that supports the Smart Screen SDK, such as:
 * [Amazon Alexa Smart Screen Dev Kit](https://developer.amazon.com/alexa/alexa-voice-service/dev-kits/amazon-smart-screen)
