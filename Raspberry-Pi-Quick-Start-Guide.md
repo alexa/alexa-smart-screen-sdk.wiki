@@ -256,8 +256,8 @@ The Alexa Smart Screen SDK depends on WebSocket++, ASIO, NodeJS, npm, and the de
 | Dependency     | Minimum Version |
 | :------------- | :------------- |
 | [WebSocket++](https://github.com/zaphoyd/websocketpp) | -0.8.1 |
-    | [asio](https://think-async.com/Asio/) | 1:1.10.6-3 |
-        | [NodeJS](https://nodejs.org/en/download/) | 12 |
+| [asio](https://think-async.com/Asio/) | 1:1.10.6-3 |
+| [NodeJS](https://nodejs.org/en/download/) | 12 |
 
 1. Install WebSocket++ as follows:
 ```
