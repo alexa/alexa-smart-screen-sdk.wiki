@@ -169,7 +169,7 @@ Once that command has completed, run `make`:
 
 5. **IMPORTANT**: Create a backup copy of your `AlexaClientSDKConfig.json` file. Subsequent builds will reset the contents of this file.
 
-## Test the microphone, record, and play functions
+## Configure the microphone and speaker
 
 1. A fresh Raspbian Stretch image requires updates to the `~/.asoundrc` file before you can test the microphone. If there is no `~/.asoundrc` file, create an empty one. Open `~/.asoundrc` in a text editor, replace the contents with the following lines, and save the file:
 ```
@@ -231,7 +231,7 @@ If everything works, you should see a message indicating that audio is recording
     ########################################
 ```
 
-8. You can now test out the AVS Device SDK sample app with the enabled microphone on your laptop:
+8. You can now test out the AVS Device SDK sample app:
 * Press **t + Enter** to ask Alexa a question. You do not need to include "Alexa" at the start of your question. For example, try, "What time is it?" or "How is the weather?"
 * Press **q + Enter** to quit and exit the app.
 
