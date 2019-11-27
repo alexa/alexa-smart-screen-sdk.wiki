@@ -35,13 +35,15 @@ A browser built on the Webkit/Chromium-based web engine that supports the follow
 * **Earbuds** or **external speaker** with 3.5-mm audio cable
 * **USB keyboard & pointer (such as a mouse)** 
 * **HDMI monitor**
-* **Internet connection** - Ethernet or 2.4 GHZ WiFi
+* **Internet connection** - Ethernet or 2.4 GHZ Wi-Fi
 
 ## Register an AVS device on the developer portal and create a security profile
 
-Before you can download and install the AVS Device SDK and the Alexa Smart Screen SDK, you'll need to [register an AVS device and create a security profile](https://developer.amazon.com/docs/alexa-voice-service/register-a-product.html#). Upon completion, you'll download a config.json file that contains your client ID and client secret. These are used to retrieve access and refresh tokens to authorize your interactions with Alexa. Save the `config.json` file somewhere easily accessible, as you will need it in the steps below.
+Before you can set up your development environment on your Raspberry Pi, you must [register an AVS device and create a security profile](https://developer.amazon.com/docs/alexa-voice-service/register-a-product.html#). Upon completion, download the `config.json` file that contains your client ID and client secret. You need your client ID and client secret to retrieve access and refresh tokens to authorize your interactions with Alexa. Save the `config.json` file somewhere easily accessible. You will need this file in the following steps.
 
 ## Set up your environment
+
+Before you can download and install the AVS Device SDK and the Alexa Smart Screen SDK, you must set up your development environment on your Raspberry Pi.
 
 **To set up your development environment on your Raspberry Pi**
 
@@ -114,6 +116,10 @@ You should see the following output.
 
 ## Download and build the AVS Device SDK
 
+Now you're ready to download and build the AVS Device SDK.
+
+**To download and build the AVS Device SDK**
+
 1. To clone version 1.15 of the AVS Device SDK into the `sdk-source` folder, run the following commands:
 ```
     cd /home/pi/sdk_folder/sdk-source
@@ -142,6 +148,10 @@ You should see the following output.
 ```
 
 ## Generate a configuration file
+
+Before you can test the AVS Device SDK, you must generate a configuration file for your device.
+
+**To generate a configuration file**
 
 1. Locate the `config.json` file that you downloaded when you registered your AVS device on the developer portal.
 
@@ -296,6 +306,10 @@ The Alexa Smart Screen SDK depends on WebSocket++, ASIO, Node.js, npm, and the d
 
 ## Download and build the Alexa Smart Screen SDK
 
+Now you're ready to to download and build the Alexa Smart Screen SDK on your Raspberry Pi. 
+
+**To download and build the Alexa Smart Screen SDK**
+
 1. To download the Alexa Smart Screen SDK, run the following command.
 ```
     cd /home/pi/sdk_folder
@@ -332,7 +346,11 @@ The Alexa Smart Screen SDK depends on WebSocket++, ASIO, Node.js, npm, and the d
     make
 ```
 
-## Test the Alexa Smart Screen SDK Sample App
+## Test the Alexa Smart Screen SDK sample app
+
+Now that you've installed the Alexa Smart Screen SDK, you can test it by running the sample app.
+
+**To test the Alexa Smart Screen SDK sample app**
 
 1. To run the sample app, run the following command.
 ```
