@@ -5,7 +5,7 @@ This page describes how to set up the Alexa Smart Screen SDK on a computer runni
 ## Ubuntu Requirements
 
 * Ubuntu Linux 18.04 LTS
-* NodeJS v10.0 or higher
+* Node.js v10.0 or higher
 
 
 ## Process Overview
@@ -397,14 +397,16 @@ After building the APL Core Library, build the Alexa Smart Screen SDK itself. Yo
 
 To build the Alexa Smart Screen SDK:
 
-1. Download and install websocketpp:
+1. Install Node.js by running the following commands.
+```
+   curl -sL https://deb.nodesource.com/setup_13.x | sudo -E bash -
+   sudo apt-get install -y nodejs
+```
+2. Download and install websocketpp:
 
-   1. Navigate to your `third-party` directory:
-
+   a. Navigate to your `third-party` directory:
       <pre>cd ~/sdk_folder/third-party</pre>
-
-   2. Download and extract `websocketpp`:
-
+   b. Download and extract `websocketpp`:
       <pre>wget https://github.com/zaphoyd/websocketpp/archive/0.8.1.tar.gz -O websocketpp-0.8.1.tar.gz</pre>
 
       You should see the following text output:
@@ -424,9 +426,7 @@ To build the Alexa Smart Screen SDK:
       websocketpp-0.8.1.tar.gz                      [ <=>                                                                                  ] 683.07K  3.69MB/s    in 0.2s    
 
       2019-10-22 15:04:26 (3.69 MB/s) - ‘websocketpp-0.8.1.tar.gz’ saved [699468]</pre>
-
-   3. Extract `websocketpp`:
-
+   c. Extract `websocketpp`:
       <pre>tar -xvzf websocketpp-0.8.1.tar.gz</pre>
 
       You should see output similar to the following truncated example in your terminal window:
