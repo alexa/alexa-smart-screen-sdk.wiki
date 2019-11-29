@@ -355,8 +355,8 @@ Now that you've installed the Alexa Smart Screen SDK, you can test it by running
 1. To run the sample app, run the following command.
 ```
     cd /home/pi/sdk_folder/ss-build
-    PA_ALSA_PLUGHW=1 ./modules/Alexa/SampleApp/src/SampleApp -C 
-    /home/pi/sdk_folder/sdk-build/Integration/AlexaClientSDKConfig.json -C
+    PA_ALSA_PLUGHW=1 ./modules/Alexa/SampleApp/src/SampleApp -C \
+    /home/pi/sdk_folder/sdk-build/Integration/AlexaClientSDKConfig.json -C \
     /home/pi/sdk_folder/alexa-smart-screen-sdk/modules/GUI/config/SmartScreenSDKConfig.json -L INFO
 ```
 
