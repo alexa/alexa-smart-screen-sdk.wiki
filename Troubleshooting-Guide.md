@@ -152,6 +152,34 @@ Run:
 export DYLD_LIBRARY_PATH=$HOME/sdk_folder/sdk-install/lib:$DYLD_LIBRARY_PATH
 ```
 
+### Issue: Compatibility issue with `websocketpp` 0.8.1 and `asio`
+
+### Symptoms
+
+Some users have reported that Alexa Smart Screen SDK build fails due to compatibility issue reported in [https://github.com/zaphoyd/websocketpp/issues/794](https://github.com/zaphoyd/websocketpp/issues/794).
+
+### Resolution
+
+1. In step 7.1.ii, `git clone` the `websocketpp` project from [https://github.com/zaphoyd/websocketpp/](https://github.com/zaphoyd/websocketpp/) into your Smart Screen SDK `third-party` directory. 
+2. Check out the `develop` branch.
+3. In step 7.5, use the following `cmake` command:
+```
+cmake -DCMAKE_PREFIX_PATH=$HOME/sdk_folder/sdk-install \
+-DWEBSOCKETPP_INCLUDE_DIR=$HOME/sdk_folder/third-party/websocketpp \
+-DDISABLE_WEBSOCKET_SSL=ON \
+-DGSTREAMER_MEDIA_PLAYER=ON \
+-DCMAKE_BUILD_TYPE=DEBUG \
+-DPORTAUDIO=ON -DPORTAUDIO_LIB_PATH=$HOME/sdk_folder/third-party/portaudio/lib/.libs/libportaudio.a \
+-DPORTAUDIO_INCLUDE_DIR=$HOME/sdk_folder/third-party/portaudio/include/ \
+-DAPL_CORE=ON \
+-DAPLCORE_INCLUDE_DIR=$HOME/sdk_folder/apl-core-library/aplcore/include \
+-DAPLCORE_LIB_DIR=$HOME/sdk_folder/apl-core-library/build/aplcore \
+-DYOGA_INCLUDE_DIR=$HOME/sdk_folder/apl-core-library/build/yoga-prefix/src/yoga \
+-DYOGA_LIB_DIR=$HOME/sdk_folder/apl-core-library/build/lib \
+../alexa-smart-screen-sdk
+
+```
+
 ## Raspberry Pi
 
 ### Issue: Alexa Smart Screen SDK build fails on Raspbian Buster
