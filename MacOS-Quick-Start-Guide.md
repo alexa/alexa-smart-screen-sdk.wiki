@@ -380,7 +380,7 @@ To build the APL Core Library:
 
 1. Navigate to the APL Core Library directory:
 
-   <pre>cd ~/sdk_folder/APLCoreLibrary</pre>
+   <pre>cd ~/sdk_folder/apl-core-library</pre>
 
 2. Create and enter a build directory for the APL Core Library:
 
@@ -412,7 +412,7 @@ To build the APL Core Library:
    Building documentation
    -- Configuring done
    -- Generating done
-   -- Build files have been written to: /Users/me/sdk_folder/APLCoreLibrary/build</pre>
+   -- Build files have been written to: /Users/me/sdk_folder/apl-core-library/build</pre>
 
 4. Build the APL Core Library:
 
@@ -503,11 +503,11 @@ To build the SDK:
    -DPORTAUDIO=ON -DPORTAUDIO_LIB_PATH=$HOME/sdk_folder/third-party/portaudio/lib/.libs/libportaudio.a \
    -DPORTAUDIO_INCLUDE_DIR=$HOME/sdk_folder/third-party/portaudio/include/ \
    -DAPL_CORE=ON \
-   -DAPLCORE_INCLUDE_DIR=$HOME/sdk_folder/APLCoreLibrary/aplcore/include \
-   -DAPLCORE_LIB_DIR=$HOME/sdk_folder/APLCoreLibrary/build/aplcore \
-   -DYOGA_INCLUDE_DIR=$HOME/sdk_folder/APLCoreLibrary/build/yoga-prefix/src/yoga \
-   -DYOGA_LIB_DIR=$HOME/sdk_folder/APLCoreLibrary/build/lib \
-   ../Alexa-smart-screen-sdk-for-linux</pre>
+   -DAPLCORE_INCLUDE_DIR=$HOME/sdk_folder/apl-core-library/aplcore/include \
+   -DAPLCORE_LIB_DIR=$HOME/sdk_folder/apl-core-library/build/aplcore \
+   -DYOGA_INCLUDE_DIR=$HOME/sdk_folder/apl-core-library/build/yoga-prefix/src/yoga \
+   -DYOGA_LIB_DIR=$HOME/sdk_folder/apl-core-library/build/lib \
+   ../Alexa-smart-screen-sdk</pre>
 
    The following example shows truncated output from cmake:
 
@@ -553,11 +553,11 @@ To build the SDK:
    audited 6584 packages in 3.62s
    found 0 vulnerabilities
 
-   > gui@1.0.0 build /Users/me/sdk_folder/Alexa-smart-screen-sdk-for-linux/modules/GUI/js
+   > gui@1.0.0 build /Users/me/sdk_folder/Alexa-smart-screen-sdk/modules/GUI/js
    > npm run lint && webpack --config webpack.config.js "--output-path" "/Users/me/sdk_folder/ss-build/modules/GUI" "--define" "DISABLE_WEBSOCKET_SSL=true"
 
 
-   > gui@1.0.0 lint /Users/me/sdk_folder/Alexa-smart-screen-sdk-for-linux/modules/GUI/js
+   > gui@1.0.0 lint /Users/me/sdk_folder/Alexa-smart-screen-sdk/modules/GUI/js
    > tslint --project tsconfig.json -c tslint.json 'src/**/*.ts' 'src/**/.tsx'
 
    Hash: 12462024bc3092060422
@@ -598,7 +598,7 @@ To build the SDK:
                                    index.html  187 bytes          [emitted]  
                                main.bundle.js   4.18 MiB    main  [emitted]  main
    Entrypoint main = main.bundle.js
-   [../../apl-client/index.js] /Users/me/sdk_folder/Alexa-smart-screen-sdk-for-linux/modules/GUI/apl-client/index.js 490 KiB {main} [built]
+   [../../apl-client/index.js] /Users/me/sdk_folder/Alexa-smart-screen-sdk/modules/GUI/apl-client/index.js 490 KiB {main} [built]
    [../node_modules/css-loader/dist/cjs.js!./main.css] 4.46 KiB {main} [built]
    [./app.tsx] 13.5 KiB {main} [built]
    [./images/alexa.png] 82 bytes {main} [built]
