@@ -55,7 +55,7 @@ This diagram illustrates the data flows between components that comprise the Ale
 
 ## Security Best Practices
 
-All Alexa products should adopt the [Security Best Practices for Alexa](https://developer.amazon.com/docs/alexa-voice-service/security-best-practices.html). Security requirements for the Smart Screen SDK can be found in [Security Requirements for Smart Screen AVS](https://github.com/alexa/alexa-smart-screen-sdk/wiki/Security-Requirements-for-Smart-Screen-AVS).
+All Alexa products should adopt the [Security Best Practices for Alexa](https://developer.amazon.com/docs/alexa-voice-service/security-best-practices.html). Security requirements for the Smart Screen SDK can be found in [Security Requirements for Alexa Smart Screen SDK](https://developer.amazon.com/en-US/docs/alexa/alexa-smart-screen-sdk/security-requirements.html).
 
 ## Important Considerations
 
